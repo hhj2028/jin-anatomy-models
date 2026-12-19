@@ -1,0 +1,7 @@
+Wu, Y., Hikspoors, J. P. J. M., Mommen, G., Dabhoiwala, N. F., Hu, X., Tan, L.-W., Zhang, S.-X., & Lamers, W. H. (2020). Interactive three-dimensional teaching models of the female and male pelvic floor. Clinical Anatomy, 33(2), 275-285. https://doi.org/10.1002/ca.23508. Open access, CC BY 4.0. Surfaces from the supporting female pelvis 3D-PDF (CA-33-275-s002.pdf).
+
+Licence: https://creativecommons.org/licenses/by/4.0/
+
+Changes: Surfaces read from the 3D-PDF and moved onto the HRA female pelvis: affine fit of the pelvic bones; the vagina and rectum of the model moved onto the HRA vagina and rectum, each structure following the bone or organ it lies on; attachments drawn onto the HRA bone; points inside an HRA organ moved to its surface. Names changed to the terms used in the app. Surfaces thinned to points 0.8 mm apart. The urethra, its sphincter and raphe are laid along a new centre line from their lower end (unchanged, at the external orifice) to 1 mm under the HRA bladder neck, every level moved along it in proportion, so the urethra keeps its proportions and the sphincter its place around its middle; the source urethra (about 4 cm) is shortened evenly to the room this woman has between her bladder neck and the vulva.
+
+Limits: The source model is another woman than the HRA female; positions follow the HRA bones, vagina and rectum, shapes are those of the source model. The HRA female has no urethra, anal canal or vulva of her own to check these structures against. Skin, fat, vessels and the organs of the source model are not used.

@@ -5,8 +5,8 @@
       "sourcePins": [
         {
           "path": "vmra-anatomy/dist/models/z-anatomy/manifest.json",
-          "bytes": 82558,
-          "sha256": "f8e877e239fa3ef9e805d29db63b2ca86230a983b0ea63e7d9943e60d37c079c"
+          "bytes": 82599,
+          "sha256": "be1ead32d007c677b63d0939d4f80f810532d348313bc0ee32ccf4099fc4952b"
         },
         {
           "path": "vmra-anatomy/dist/models/z-anatomy/meshes.json",
@@ -20,8 +20,8 @@
         },
         {
           "path": "vmra-anatomy/dist/models/z-anatomy/ATTRIBUTION.txt",
-          "bytes": 1645,
-          "sha256": "8e6ad47df398e75334ec43ff14c77bde971746febd14090a9840db6df766f5ce"
+          "bytes": 1760,
+          "sha256": "ce055b306b4a918fbd6957d2ded69b9f1a1d1d4cb0d945a7ce9aff8ad311441b"
         }
       ],
       "candidatePin": {
@@ -725,8 +725,8 @@
       "sourcePins": [
         {
           "path": "vmra-anatomy/dist/models/z-anatomy/manifest.json",
-          "bytes": 82558,
-          "sha256": "f8e877e239fa3ef9e805d29db63b2ca86230a983b0ea63e7d9943e60d37c079c"
+          "bytes": 82599,
+          "sha256": "be1ead32d007c677b63d0939d4f80f810532d348313bc0ee32ccf4099fc4952b"
         },
         {
           "path": "vmra-anatomy/dist/models/z-anatomy/meshes.json",
@@ -740,8 +740,8 @@
         },
         {
           "path": "vmra-anatomy/dist/models/z-anatomy/ATTRIBUTION.txt",
-          "bytes": 1645,
-          "sha256": "8e6ad47df398e75334ec43ff14c77bde971746febd14090a9840db6df766f5ce"
+          "bytes": 1760,
+          "sha256": "ce055b306b4a918fbd6957d2ded69b9f1a1d1d4cb0d945a7ce9aff8ad311441b"
         }
       ],
       "originalDirectOwnerRows": [
@@ -940,8 +940,8 @@
     "sourcePins": [
       {
         "path": "vmra-anatomy/dist/models/z-anatomy/manifest.json",
-        "bytes": 82558,
-        "sha256": "f8e877e239fa3ef9e805d29db63b2ca86230a983b0ea63e7d9943e60d37c079c"
+        "bytes": 82599,
+        "sha256": "be1ead32d007c677b63d0939d4f80f810532d348313bc0ee32ccf4099fc4952b"
       },
       {
         "path": "vmra-anatomy/dist/models/z-anatomy/meshes.json",
@@ -955,13 +955,13 @@
       },
       {
         "path": "vmra-anatomy/dist/models/z-anatomy/ATTRIBUTION.txt",
-        "bytes": 1645,
-        "sha256": "8e6ad47df398e75334ec43ff14c77bde971746febd14090a9840db6df766f5ce"
+        "bytes": 1760,
+        "sha256": "ce055b306b4a918fbd6957d2ded69b9f1a1d1d4cb0d945a7ce9aff8ad311441b"
       },
       {
         "path": "vmra-anatomy/dist/models/z-body-viscera/manifest.json",
-        "bytes": 6068,
-        "sha256": "4e0de9ba7b3b47c39dd01b847b49c92fc94a10f7a048d31b769a1e6aca15de9c"
+        "bytes": 6109,
+        "sha256": "25f61aaa41bdc87bcc90980cfeaf975d9c7c9d8341f029116a726fd6ce876497"
       },
       {
         "path": "vmra-anatomy/dist/models/z-body-viscera/meshes.json",

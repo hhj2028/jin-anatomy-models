@@ -1,0 +1,7 @@
+JIN Anatomy Studio (2026). Female pelvic vessels, nerves, nodes and ligaments for the HRA female pelvis, registered from the connected body: Z-Anatomy (Gauthier Kervyn, Lluís Vinent and contributors; based on BodyParts3D) and Open3D / AnatomyTOOL surfaces, with JIN authored pathways where the connected body uses them. CC-BY-SA-4.0.
+
+Sources: https://www.z-anatomy.com/ and https://anatomytool.org/open3dmodel-learn (CC BY-SA 4.0). Licence: https://creativecommons.org/licenses/by-sa/4.0/
+
+Surfaces moved from the connected body onto the HRA female pelvic bones: affine fit of hip bones, sacrum and coccyx; local correction to the female bone surface; attachments drawn onto the bone; points inside a female organ moved to its surface.
+
+Limits: Only structures common to both sexes are carried over; what the female source already has is not duplicated. Positions come from a male atlas fitted to the female bones; they are not measured female anatomy. Vessels and nerves do not join the female source vessels: branch points are approximate. This woman's measured ureter and internal iliac vein lie side by side on the pelvic wall, so the internal iliac artery cannot lie both behind the ureter and in front of the vein: it is kept behind the ureter with the vein medial to it and partly in front, rather than posteromedial as in textbooks. The middle rectal arteries are drawn, not carried.

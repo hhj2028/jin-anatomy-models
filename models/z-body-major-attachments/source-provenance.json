@@ -5,12 +5,57 @@
  "method": "scripts/build_major_attachments.mjs",
  "review": [
   {
+   "id": "ZA_76adaff9a2545c",
+   "target": "Occipitalis",
+   "role": "origin",
+   "side": "right",
+   "site": "Lateral two-thirds of superior nuchal line",
+   "gapMm": 1.41,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_d28397cb59a8e2",
+   "target": "Obliquus capitis superior",
+   "role": "insertion",
+   "side": "right",
+   "site": "Between superior and inferior nuchal lines",
+   "gapMm": 1.3,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_e50e2ac736d7f4",
+   "target": "Longus capitis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Basilar part of occipital bone",
+   "gapMm": 1.43,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
    "id": "ZA_19cb43fd05da2c",
    "target": "Trapezius",
    "role": "origin",
    "side": "right",
    "site": "External occipital protuberance",
    "gapMm": 1.81,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_9c1ecc42ac0c3b",
+   "target": "Occipitalis",
+   "role": "origin",
+   "side": "left",
+   "site": "Lateral two-thirds of superior nuchal line",
+   "gapMm": 1.51,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_006a87b8797377",
+   "target": "Obliquus capitis superior",
+   "role": "insertion",
+   "side": "left",
+   "site": "Between superior and inferior nuchal lines",
+   "gapMm": 1.44,
    "roleFrom": "textbook (source label reversed)"
   },
   {
@@ -21,6 +66,33 @@
    "site": "External occipital protuberance",
    "gapMm": 1.72,
    "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_ea60f809d50292",
+   "target": "Longus capitis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Basilar part of occipital bone",
+   "gapMm": 1.38,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_25529646f3e217",
+   "target": "Medial pterygoid",
+   "role": "origin",
+   "side": "right",
+   "site": "Medial surface of lateral pterygoid plate",
+   "gapMm": 1.48,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_96bd55b099cc67",
+   "target": "Medial pterygoid",
+   "role": "origin",
+   "side": "left",
+   "site": "Medial surface of lateral pterygoid plate",
+   "gapMm": 1.36,
+   "roleFrom": "source"
   },
   {
    "id": "ZA_2ec073aa760b32",
@@ -50,12 +122,138 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_1269f120739ffb",
+   "target": "Mylohyoid",
+   "role": "origin",
+   "side": "right",
+   "site": "Mylohyoid line",
+   "gapMm": 2.92,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_0042cc37472c83",
+   "target": "Medial pterygoid",
+   "role": "insertion",
+   "side": "right",
+   "site": "Ramus of mandible",
+   "gapMm": 2.93,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_8ddd62ac2dd39b",
+   "target": "Geniohyoid",
+   "role": "origin",
+   "side": "right",
+   "site": "Inferior mental spine",
+   "gapMm": 2.64,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_d46b22885f2f3a",
+   "target": "Medial pterygoid",
+   "role": "insertion",
+   "side": "left",
+   "site": "Ramus of mandible",
+   "gapMm": 2.96,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_6298920c4dc11f",
    "target": "Temporalis",
    "role": "insertion",
    "side": "left",
    "site": "Coronoid process of mandible",
    "gapMm": 1.89,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_a74350a7d35435",
+   "target": "Mylohyoid",
+   "role": "origin",
+   "side": "left",
+   "site": "Mylohyoid line",
+   "gapMm": 2.98,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_51e3d70b8ab582",
+   "target": "Geniohyoid",
+   "role": "origin",
+   "side": "left",
+   "site": "Inferior mental spine",
+   "gapMm": 2.64,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_2e70734a9eb908",
+   "target": "Thyrohyoid",
+   "role": "insertion",
+   "side": "right",
+   "site": "Greater horn and body of hyoid",
+   "gapMm": 0.59,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_9917c77ab1d933",
+   "target": "Geniohyoid",
+   "role": "insertion",
+   "side": "right",
+   "site": "Body of hyoid",
+   "gapMm": 0.64,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_71bbdbf2943192",
+   "target": "Sternohyoid",
+   "role": "insertion",
+   "side": "right",
+   "site": "Lower border of body of hyoid",
+   "gapMm": 1.06,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_65a19b46374016",
+   "target": "Omohyoid",
+   "role": "insertion",
+   "side": "right",
+   "site": "Lower border of body of hyoid",
+   "gapMm": 1.14,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_621f83719626da",
+   "target": "Thyrohyoid",
+   "role": "insertion",
+   "side": "left",
+   "site": "Greater horn and body of hyoid",
+   "gapMm": 0.68,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_e223f02094b218",
+   "target": "Geniohyoid",
+   "role": "insertion",
+   "side": "left",
+   "site": "Body of hyoid",
+   "gapMm": 0.77,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_d1af64edd23b63",
+   "target": "Sternohyoid",
+   "role": "insertion",
+   "side": "left",
+   "site": "Lower border of body of hyoid",
+   "gapMm": 1.02,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_3e9a4a5c07af86",
+   "target": "Omohyoid",
+   "role": "insertion",
+   "side": "left",
+   "site": "Lower border of body of hyoid",
+   "gapMm": 1.3,
    "roleFrom": "source"
   },
   {
@@ -92,6 +290,24 @@
    "side": "right",
    "site": "Outer surfaces of ribs 1–9",
    "gapMm": 1.12,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_2af21a70a70796",
+   "target": "Anterior scalene",
+   "role": "insertion",
+   "side": "right",
+   "site": "Scalene tubercle of first rib",
+   "gapMm": 1.28,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_d78651772aca99",
+   "target": "Middle scalene",
+   "role": "insertion",
+   "side": "right",
+   "site": "Upper surface of first rib behind the subclavian groove",
+   "gapMm": 0.89,
    "roleFrom": "textbook (source label reversed)"
   },
   {
@@ -527,6 +743,15 @@
    "roleFrom": "textbook (source label reversed)"
   },
   {
+   "id": "ZA_4b1a553177b491",
+   "target": "Transversus thoracis",
+   "role": "origin",
+   "side": "right",
+   "site": "Posterior surface of lower body of sternum",
+   "gapMm": 1.02,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_a723b34439b4de",
    "target": "Pectoralis major",
    "role": "origin",
@@ -534,6 +759,24 @@
    "site": "Anterior sternum",
    "gapMm": 1.18,
    "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_75c0bbf15ad5eb",
+   "target": "Transversus thoracis",
+   "role": "origin",
+   "side": "left",
+   "site": "Posterior surface of lower body of sternum",
+   "gapMm": 1.08,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_5ed5a65f261967",
+   "target": "Sternohyoid",
+   "role": "origin",
+   "side": "right",
+   "site": "Medial end of clavicle",
+   "gapMm": 1.21,
+   "roleFrom": "source"
   },
   {
    "id": "ZA_604412b0bca71a",
@@ -578,6 +821,15 @@
    "side": "right",
    "site": "Medial half of clavicle",
    "gapMm": 1.7,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_cc7cd80bbdcd04",
+   "target": "Omohyoid",
+   "role": "origin",
+   "side": "right",
+   "site": "Superior border near the suprascapular notch",
+   "gapMm": 0.57,
    "roleFrom": "source"
   },
   {
@@ -671,6 +923,24 @@
    "roleFrom": "textbook (source label reversed)"
   },
   {
+   "id": "ZA_53c16dd5b1fda4",
+   "target": "Latissimus dorsi",
+   "role": "origin",
+   "side": "right",
+   "site": "Inferior angle of scapula",
+   "gapMm": 0.54,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_f36f52bfd4e280",
+   "target": "Sternohyoid",
+   "role": "origin",
+   "side": "left",
+   "site": "Medial end of clavicle",
+   "gapMm": 0.86,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_0cc404d3f4c11d",
    "target": "Deltoid",
    "role": "origin",
@@ -713,6 +983,15 @@
    "side": "left",
    "site": "Medial half of clavicle",
    "gapMm": 1.43,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_3cfec2f440b47e",
+   "target": "Omohyoid",
+   "role": "origin",
+   "side": "left",
+   "site": "Superior border near the suprascapular notch",
+   "gapMm": 0.59,
    "roleFrom": "source"
   },
   {
@@ -759,6 +1038,15 @@
    "site": "Superior medial border of scapula",
    "gapMm": 0.48,
    "roleFrom": "source"
+  },
+  {
+   "id": "ZA_8a49a0b0c59264",
+   "target": "Latissimus dorsi",
+   "role": "origin",
+   "side": "left",
+   "site": "Inferior angle of scapula",
+   "gapMm": 0.56,
+   "roleFrom": "textbook (source label reversed)"
   },
   {
    "id": "ZA_2a51513dd82e33",
@@ -851,6 +1139,24 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_0b37f9eeac03c4",
+   "target": "Flexor pollicis longus",
+   "role": "insertion",
+   "side": "right",
+   "site": "Palmar base of distal phalanx of thumb",
+   "gapMm": 3.46,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_4481ea6169f78d",
+   "target": "Extensor pollicis longus",
+   "role": "insertion",
+   "side": "right",
+   "site": "Dorsal base of distal phalanx of thumb",
+   "gapMm": 1.83,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_78c3f95a022f8f",
    "target": "Flexor digitorum profundus",
    "role": "insertion",
@@ -887,12 +1193,30 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_d0e1ad8ce0f812",
+   "target": "Extensor digitorum",
+   "role": "insertion",
+   "side": "right",
+   "site": "Dorsal bases of middle phalanges 2–5 via extensor expansion",
+   "gapMm": 2.2,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_df99717a9d3a1a",
    "target": "Flexor digitorum superficialis",
    "role": "insertion",
    "side": "right",
    "site": "Sides of middle phalanges of fingers 2-5",
    "gapMm": 3.63,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_103a031559e1c3",
+   "target": "Extensor digitorum",
+   "role": "insertion",
+   "side": "right",
+   "site": "Dorsal bases of middle phalanges 2–5 via extensor expansion",
+   "gapMm": 2.07,
    "roleFrom": "source"
   },
   {
@@ -905,12 +1229,30 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_0993e87a1ad909",
+   "target": "Extensor digitorum",
+   "role": "insertion",
+   "side": "right",
+   "site": "Dorsal bases of middle phalanges 2–5 via extensor expansion",
+   "gapMm": 1.85,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_3393c327505214",
    "target": "Flexor digitorum superficialis",
    "role": "insertion",
    "side": "right",
    "site": "Sides of middle phalanges of fingers 2-5",
    "gapMm": 3.63,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_6349e499e32d7f",
+   "target": "Extensor digitorum",
+   "role": "insertion",
+   "side": "right",
+   "site": "Dorsal bases of middle phalanges 2–5 via extensor expansion",
+   "gapMm": 1.73,
    "roleFrom": "source"
   },
   {
@@ -923,12 +1265,75 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_997938f73db9d4",
+   "target": "Adductor pollicis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Ulnar base of proximal phalanx of thumb",
+   "gapMm": 2.49,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_e9a732dd0f4787",
+   "target": "Extensor pollicis brevis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Dorsal base of proximal phalanx of thumb",
+   "gapMm": 2.42,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_3bf6131939f21e",
+   "target": "Flexor digiti minimi brevis of hand",
+   "role": "insertion",
+   "side": "right",
+   "site": "Ulnar base of proximal phalanx of little finger",
+   "gapMm": 3.98,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_05768cd847dbb2",
+   "target": "Abductor digiti minimi of hand",
+   "role": "insertion",
+   "side": "right",
+   "site": "Ulnar base of proximal phalanx of little finger",
+   "gapMm": 2.58,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_d4cef0993cff8b",
+   "target": "Abductor pollicis longus",
+   "role": "insertion",
+   "side": "right",
+   "site": "Base of first metacarpal",
+   "gapMm": 1.55,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_a0a6cf359fee78",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "right",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 1.12,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_f07126c42a91cd",
    "target": "Extensor carpi radialis longus",
    "role": "insertion",
    "side": "right",
    "site": "Dorsal base of second metacarpal",
    "gapMm": 3.18,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_14656a9694bb6e",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "right",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 1.3,
    "roleFrom": "source"
   },
   {
@@ -941,12 +1346,57 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_898ddd3fced153",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "right",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 1.3,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_e6d324c6894530",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "right",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 1.72,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_7a0dc773263ce2",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "right",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 1.47,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_c99892e35c91f7",
+   "target": "Flexor pollicis brevis",
+   "role": "origin",
+   "side": "right",
+   "site": "Trapezium and flexor retinaculum; trapezoid and capitate (deep head)",
+   "gapMm": 2.38,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_58f5138b7f64ac",
    "target": "Pronator teres",
    "role": "insertion",
    "side": "right",
    "site": "Middle lateral radial shaft",
    "gapMm": 1.29,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_6e3b02a520651a",
+   "target": "Flexor pollicis longus",
+   "role": "origin",
+   "side": "right",
+   "site": "Anterior surface of radius and interosseous membrane",
+   "gapMm": 3,
    "roleFrom": "source"
   },
   {
@@ -1022,6 +1472,24 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_b052f8f30c68c1",
+   "target": "Flexor pollicis longus",
+   "role": "insertion",
+   "side": "left",
+   "site": "Palmar base of distal phalanx of thumb",
+   "gapMm": 0.75,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_263d6c93fc5b3e",
+   "target": "Extensor pollicis longus",
+   "role": "insertion",
+   "side": "left",
+   "site": "Dorsal base of distal phalanx of thumb",
+   "gapMm": 0.74,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_1b6e1f24dc9ecf",
    "target": "Flexor digitorum profundus",
    "role": "insertion",
@@ -1058,12 +1526,30 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_0aca88061df913",
+   "target": "Extensor digitorum",
+   "role": "insertion",
+   "side": "left",
+   "site": "Dorsal bases of middle phalanges 2–5 via extensor expansion",
+   "gapMm": 0.85,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_551311a14f76f8",
    "target": "Flexor digitorum superficialis",
    "role": "insertion",
    "side": "left",
    "site": "Sides of middle phalanges of fingers 2-5",
    "gapMm": 0.49,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_602076598947fc",
+   "target": "Extensor digitorum",
+   "role": "insertion",
+   "side": "left",
+   "site": "Dorsal bases of middle phalanges 2–5 via extensor expansion",
+   "gapMm": 1.03,
    "roleFrom": "source"
   },
   {
@@ -1076,12 +1562,30 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_678b724d63a4ef",
+   "target": "Extensor digitorum",
+   "role": "insertion",
+   "side": "left",
+   "site": "Dorsal bases of middle phalanges 2–5 via extensor expansion",
+   "gapMm": 1.1,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_09cd0ba5153a62",
    "target": "Flexor digitorum superficialis",
    "role": "insertion",
    "side": "left",
    "site": "Sides of middle phalanges of fingers 2-5",
    "gapMm": 0.51,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_9ac617ed61e9b4",
+   "target": "Extensor digitorum",
+   "role": "insertion",
+   "side": "left",
+   "site": "Dorsal bases of middle phalanges 2–5 via extensor expansion",
+   "gapMm": 1.45,
    "roleFrom": "source"
   },
   {
@@ -1094,6 +1598,60 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_926340aa6d8486",
+   "target": "Adductor pollicis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Ulnar base of proximal phalanx of thumb",
+   "gapMm": 0.58,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_e912d45fbcc62f",
+   "target": "Extensor pollicis brevis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Dorsal base of proximal phalanx of thumb",
+   "gapMm": 0.69,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_ac2bb92359feb6",
+   "target": "Flexor digiti minimi brevis of hand",
+   "role": "insertion",
+   "side": "left",
+   "site": "Ulnar base of proximal phalanx of little finger",
+   "gapMm": 0.43,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_d36a54887d8b93",
+   "target": "Abductor digiti minimi of hand",
+   "role": "insertion",
+   "side": "left",
+   "site": "Ulnar base of proximal phalanx of little finger",
+   "gapMm": 0.47,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_1b2d88c7297a31",
+   "target": "Abductor pollicis longus",
+   "role": "insertion",
+   "side": "left",
+   "site": "Base of first metacarpal",
+   "gapMm": 0.95,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_9e44092d61abbf",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "left",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 0.87,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_41cd80fb20e681",
    "target": "Extensor carpi radialis longus",
    "role": "insertion",
@@ -1103,12 +1661,57 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_2c42ca356524d5",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "left",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 1.07,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_f3cee517421543",
    "target": "Extensor carpi radialis brevis",
    "role": "insertion",
    "side": "left",
    "site": "Dorsal base of third metacarpal",
    "gapMm": 0.77,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_90c8200c83af9d",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "left",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 0.93,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_4b68b70df34351",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "left",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 0.7,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_6b979b369511ff",
+   "target": "Dorsal interossei of hand",
+   "role": "origin",
+   "side": "left",
+   "site": "Adjacent sides of metacarpals 1–5",
+   "gapMm": 0.9,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_b910b2497b3437",
+   "target": "Flexor pollicis longus",
+   "role": "origin",
+   "side": "left",
+   "site": "Anterior surface of radius and interosseous membrane",
+   "gapMm": 4,
    "roleFrom": "source"
   },
   {
@@ -1301,6 +1904,15 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_7d60b1ea2e909f",
+   "target": "Quadriceps femoris",
+   "role": "insertion",
+   "side": "right",
+   "site": "Patella via quadriceps tendon",
+   "gapMm": 1.86,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_beaae772903192",
    "target": "Popliteus",
    "role": "origin",
@@ -1323,7 +1935,7 @@
    "target": "Adductor magnus",
    "role": "insertion",
    "side": "right",
-   "site": "Adductor tubercle",
+   "site": "Linea aspera and medial supracondylar line",
    "gapMm": 1.48,
    "roleFrom": "source"
   },
@@ -1373,6 +1985,15 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_a18ee5d41b2a6b",
+   "target": "Fibularis tertius",
+   "role": "origin",
+   "side": "right",
+   "site": "Distal anterior fibular shaft",
+   "gapMm": 1.75,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_eeec20099ac800",
    "target": "Extensor digitorum longus",
    "role": "origin",
@@ -1388,6 +2009,15 @@
    "side": "right",
    "site": "Head of fibula",
    "gapMm": 0.86,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_9e028b6d71d39c",
+   "target": "Quadriceps femoris",
+   "role": "insertion",
+   "side": "left",
+   "site": "Patella via quadriceps tendon",
+   "gapMm": 1.86,
    "roleFrom": "source"
   },
   {
@@ -1413,7 +2043,7 @@
    "target": "Adductor magnus",
    "role": "insertion",
    "side": "left",
-   "site": "Adductor tubercle",
+   "site": "Linea aspera and medial supracondylar line",
    "gapMm": 1.33,
    "roleFrom": "source"
   },
@@ -1454,6 +2084,15 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_2234db5c44025a",
+   "target": "Fibularis tertius",
+   "role": "origin",
+   "side": "left",
+   "site": "Distal anterior fibular shaft",
+   "gapMm": 1.94,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_557bbd3d01afb5",
    "target": "Extensor digitorum longus",
    "role": "origin",
@@ -1472,6 +2111,60 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_dd33e6745af104",
+   "target": "Flexor digitorum brevis",
+   "role": "origin",
+   "side": "right",
+   "site": "Medial process of calcaneal tuberosity and plantar aponeurosis",
+   "gapMm": 0.82,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_5495dd8ef40e35",
+   "target": "Abductor hallucis",
+   "role": "origin",
+   "side": "right",
+   "site": "Medial process of calcaneal tuberosity",
+   "gapMm": 0.87,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_c2319a7c1de95c",
+   "target": "Extensor hallucis brevis",
+   "role": "origin",
+   "side": "right",
+   "site": "Dorsal surface of calcaneus",
+   "gapMm": 1.27,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_66708c4a0830b3",
+   "target": "Flexor digitorum brevis",
+   "role": "origin",
+   "side": "left",
+   "site": "Medial process of calcaneal tuberosity and plantar aponeurosis",
+   "gapMm": 1.06,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_040b25037e1ac8",
+   "target": "Abductor hallucis",
+   "role": "origin",
+   "side": "left",
+   "site": "Medial process of calcaneal tuberosity",
+   "gapMm": 0.76,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_e2ffc057d92cb7",
+   "target": "Extensor hallucis brevis",
+   "role": "origin",
+   "side": "left",
+   "site": "Dorsal surface of calcaneus",
+   "gapMm": 1.2,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_018808776a055e",
    "target": "Tibialis anterior",
    "role": "insertion",
@@ -1479,6 +2172,15 @@
    "site": "Base of first metatarsal",
    "gapMm": 1.03,
    "roleFrom": "source"
+  },
+  {
+   "id": "ZA_fe8640bd9aa9c2",
+   "target": "Adductor hallucis",
+   "role": "origin",
+   "side": "right",
+   "site": "Bases of metatarsals 2–4",
+   "gapMm": 1.17,
+   "roleFrom": "textbook (source label reversed)"
   },
   {
    "id": "ZA_03c97d7b04febd",
@@ -1490,6 +2192,42 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_267b02df8a8468",
+   "target": "Fibularis tertius",
+   "role": "insertion",
+   "side": "right",
+   "site": "Dorsal base of fifth metatarsal",
+   "gapMm": 1.02,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_e92ef8d412dee7",
+   "target": "Adductor hallucis",
+   "role": "origin",
+   "side": "right",
+   "site": "Bases of metatarsals 2–4",
+   "gapMm": 0.5,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_075798392b6db9",
+   "target": "Adductor hallucis",
+   "role": "origin",
+   "side": "right",
+   "site": "Bases of metatarsals 2–4",
+   "gapMm": 0.54,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_9e326fab9b0870",
+   "target": "Adductor hallucis",
+   "role": "origin",
+   "side": "right",
+   "site": "Bases of metatarsals 2–4",
+   "gapMm": 0.47,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
    "id": "ZA_8f50b9c9d91fa0",
    "target": "Tibialis anterior",
    "role": "insertion",
@@ -1499,6 +2237,15 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_a6b9f8b4e2d528",
+   "target": "Adductor hallucis",
+   "role": "origin",
+   "side": "left",
+   "site": "Bases of metatarsals 2–4",
+   "gapMm": 0.77,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
    "id": "ZA_ffd42816025a8f",
    "target": "Fibularis brevis",
    "role": "insertion",
@@ -1506,6 +2253,42 @@
    "site": "Tuberosity at base of fifth metatarsal",
    "gapMm": 0.45,
    "roleFrom": "source"
+  },
+  {
+   "id": "ZA_8999fffd8bd00a",
+   "target": "Fibularis tertius",
+   "role": "insertion",
+   "side": "left",
+   "site": "Dorsal base of fifth metatarsal",
+   "gapMm": 0.9,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_aca5eabc34b8a1",
+   "target": "Adductor hallucis",
+   "role": "origin",
+   "side": "left",
+   "site": "Bases of metatarsals 2–4",
+   "gapMm": 0.5,
+   "roleFrom": "textbook (source label reversed)"
+  },
+  {
+   "id": "ZA_d64c261101622a",
+   "target": "Adductor hallucis",
+   "role": "origin",
+   "side": "left",
+   "site": "Bases of metatarsals 2–4",
+   "gapMm": 0.51,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_73e5ba3d7d5bee",
+   "target": "Adductor hallucis",
+   "role": "origin",
+   "side": "left",
+   "site": "Bases of metatarsals 2–4",
+   "gapMm": 0.5,
+   "roleFrom": "textbook (source label reversed)"
   },
   {
    "id": "ZA_f78c42fdfdd83e",
@@ -1589,6 +2372,114 @@
    "roleFrom": "source"
   },
   {
+   "id": "ZA_29d61003645962",
+   "target": "Extensor digitorum brevis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Toes 2–4 via extensor digitorum longus tendons",
+   "gapMm": 0.74,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_f8cd9d291b4a5d",
+   "target": "Flexor digitorum brevis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Sides of middle phalanges of toes 2–5",
+   "gapMm": 0.58,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_79874d68ac3793",
+   "target": "Extensor digitorum brevis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Toes 2–4 via extensor digitorum longus tendons",
+   "gapMm": 0.84,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_fd3f328888737c",
+   "target": "Flexor digitorum brevis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Sides of middle phalanges of toes 2–5",
+   "gapMm": 1.52,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_9293ca756ff5a7",
+   "target": "Extensor digitorum brevis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Toes 2–4 via extensor digitorum longus tendons",
+   "gapMm": 0.74,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_acbeca1cf8fe80",
+   "target": "Flexor digitorum brevis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Sides of middle phalanges of toes 2–5",
+   "gapMm": 0.54,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_9d472bdc6b9229",
+   "target": "Extensor digitorum longus",
+   "role": "insertion",
+   "side": "right",
+   "site": "Dorsal middle phalanges of toes 2-5",
+   "gapMm": 0.67,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_b9d3b2d3ba1b5f",
+   "target": "Flexor hallucis brevis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Both sides of base of proximal phalanx of great toe (via sesamoids)",
+   "gapMm": 0.68,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_a51370c9821949",
+   "target": "Abductor hallucis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Medial base of proximal phalanx of great toe",
+   "gapMm": 0.77,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_5c851c09c5c57e",
+   "target": "Flexor hallucis brevis",
+   "role": "insertion",
+   "side": "right",
+   "site": "Both sides of base of proximal phalanx of great toe (via sesamoids)",
+   "gapMm": 0.86,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_34b938a7bad778",
+   "target": "Abductor digiti minimi of foot",
+   "role": "insertion",
+   "side": "right",
+   "site": "Lateral base of proximal phalanx of little toe",
+   "gapMm": 0.96,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_7a2de3ae8d1dad",
+   "target": "Flexor digiti minimi brevis of foot",
+   "role": "insertion",
+   "side": "right",
+   "site": "Lateral base of proximal phalanx of little toe",
+   "gapMm": 0.85,
+   "roleFrom": "source"
+  },
+  {
    "id": "ZA_4dd928f2f6a734",
    "target": "Extensor digitorum longus",
    "role": "insertion",
@@ -1667,6 +2558,114 @@
    "side": "left",
    "site": "Plantar bases of distal phalanges of toes 2-5",
    "gapMm": 0.54,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_c17d19cb099fb4",
+   "target": "Extensor digitorum brevis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Toes 2–4 via extensor digitorum longus tendons",
+   "gapMm": 0.58,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_4599de2ac7a5ac",
+   "target": "Flexor digitorum brevis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Sides of middle phalanges of toes 2–5",
+   "gapMm": 0.57,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_216c1630b1a725",
+   "target": "Extensor digitorum brevis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Toes 2–4 via extensor digitorum longus tendons",
+   "gapMm": 0.5,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_9cd8fb5d85b753",
+   "target": "Flexor digitorum brevis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Sides of middle phalanges of toes 2–5",
+   "gapMm": 0.39,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_268ffddd0f458f",
+   "target": "Extensor digitorum brevis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Toes 2–4 via extensor digitorum longus tendons",
+   "gapMm": 0.61,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_5ddc1691c68743",
+   "target": "Flexor digitorum brevis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Sides of middle phalanges of toes 2–5",
+   "gapMm": 0.45,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_a1b63fde2cf64e",
+   "target": "Extensor digitorum longus",
+   "role": "insertion",
+   "side": "left",
+   "site": "Dorsal middle phalanges of toes 2-5",
+   "gapMm": 0.48,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_01728c210f2085",
+   "target": "Flexor hallucis brevis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Both sides of base of proximal phalanx of great toe (via sesamoids)",
+   "gapMm": 0.7,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_dd4fa5f08d6425",
+   "target": "Abductor hallucis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Medial base of proximal phalanx of great toe",
+   "gapMm": 0.76,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_027c01676723a8",
+   "target": "Flexor hallucis brevis",
+   "role": "insertion",
+   "side": "left",
+   "site": "Both sides of base of proximal phalanx of great toe (via sesamoids)",
+   "gapMm": 0.76,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_3ba20b60f8641f",
+   "target": "Abductor digiti minimi of foot",
+   "role": "insertion",
+   "side": "left",
+   "site": "Lateral base of proximal phalanx of little toe",
+   "gapMm": 0.41,
+   "roleFrom": "source"
+  },
+  {
+   "id": "ZA_04e8f2fa961646",
+   "target": "Flexor digiti minimi brevis of foot",
+   "role": "insertion",
+   "side": "left",
+   "site": "Lateral base of proximal phalanx of little toe",
+   "gapMm": 0.58,
    "roleFrom": "source"
   }
  ]

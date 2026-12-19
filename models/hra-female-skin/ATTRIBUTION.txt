@@ -1,0 +1,7 @@
+Kristen Browne and Heidi Schlehlein, 3D Reference Organ for Skin, Female v1.5, HuBMAP / Human Reference Atlas. DOI: 10.48539/HBM453.MVPL.398. CC BY 4.0.
+
+Source: https://doi.org/10.48539/HBM453.MVPL.398 (CC BY 4.0). Licence: https://creativecommons.org/licenses/by/4.0/
+
+Changes: Cut to the height of the pelvis view (y -0.17 to 0.26 m); the forearms and hands beside the hips left out (2 pieces); where the smoothed source skin lay inside a measured muscle of the same specimen (Visible Human Female, University of Denver) it was moved outward along its normal to 3 mm outside the muscle, with a smooth falloff over 3 cm (largest move 9.5 mm + 3 mm); split into a front and a back sheet by the way each triangle faces (stray triangles on the turn go with the sheet around them, so the sheets meet along one line each side); the cut ends closed with flat surfaces (a third mesh). Original coordinates otherwise retained.
+
+Limits: The source skin is a smoothed surface: the labia, the vestibule and the pudendal cleft are not modelled. Cut at the waist and across the thighs and closed there with flat cut surfaces, beyond the CT range. Moved outward locally where the back of the thighs, flattened on the table, lay inside the measured muscles.

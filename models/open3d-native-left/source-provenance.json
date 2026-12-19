@@ -9,13 +9,13 @@
   "sourcePins": [
     {
       "path": "vmra-anatomy/dist/models/open3d-muscles-thorax-abdomen/manifest.json",
-      "bytes": 9754,
-      "sha256": "ec97d7b070405981902a5677297cbaaa039e672df1e076ae94650f9e2bde9716"
+      "bytes": 9876,
+      "sha256": "47b7835ae6aee5951edb19dc7805984f95e6d191a57078a593ecb171c7eeaec0"
     },
     {
       "path": "vmra-anatomy/dist/models/open3d-muscles-thorax-abdomen/meshes.json",
-      "bytes": 169915,
-      "sha256": "7466fce19452f6903b5d20b078d39bcecea1732c2b9a69b26028e765c5930c79"
+      "bytes": 178273,
+      "sha256": "ce6b2a5e69c3adbdd973d46b900a83e3670fbf4fca21a92251a8e814d77554f2"
     },
     {
       "path": "vmra-anatomy/dist/models/open3d-muscles-thorax-abdomen/open3d-muscles-thorax-abdomen-skeletal-01.glb",
@@ -24,13 +24,13 @@
     },
     {
       "path": "vmra-anatomy/dist/models/open3d-muscles-thorax-abdomen/ATTRIBUTION.txt",
-      "bytes": 1192,
-      "sha256": "c0152d4616e9ec0cb2a0e3f7559796e0cb4c811fe9922a8eebf79c456961c675"
+      "bytes": 1448,
+      "sha256": "a05cedfa320322a5398fa59a83613132e79a58ecebacf4c52071f80eb07dbf0f"
     },
     {
       "path": "vmra-anatomy/dist/models/open3d-muscles-thorax-abdomen/CREDITS.json",
-      "bytes": 1538,
-      "sha256": "95e60d6fa7e7f8a8f517a815dcf59349aafd7b88aed1cb24201813bd486d1257"
+      "bytes": 1687,
+      "sha256": "cce0d0dcc397c025b245046bce9e8f5a3bdf2a59d50da1fff92c20d1178b475b"
     }
   ],
   "exporterPin": {

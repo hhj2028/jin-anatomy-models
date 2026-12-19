@@ -1,0 +1,52 @@
+[
+  {
+    "id": "VMRA_SPLENIC_PLEXUS_01",
+    "conceptId": "",
+    "nameEn": "Splenic plexus",
+    "nameKo": "비장신경얼기",
+    "sourceNodeName": "Splenic plexus",
+    "sourcePath": "Illustrative autonomic pathways/Splenic plexus",
+    "sourceFile": "splenic-plexus.glb",
+    "system": "nervous",
+    "displaySystem": "nervous",
+    "meshIds": [
+      "VMRA_SPLENIC_PLEXUS_01"
+    ],
+    "bounds": [
+      [
+        0.016412802040576935,
+        1.1447830200195312,
+        -0.006281598005443811
+      ],
+      [
+        0.08615502715110779,
+        1.1636903285980225,
+        0.025608355179429054
+      ]
+    ],
+    "vertices": 21012,
+    "triangles": 42000,
+    "license": "CC-BY-SA-4.0",
+    "additionalAttribution": [],
+    "appearance": "nerve",
+    "appearanceStyle": {
+      "color": "#dfaa37",
+      "roughness": 0.62
+    },
+    "elementId": "VMRA_SPLENIC_PLEXUS_01",
+    "anatomicalRepresentation": "illustrative-pathway",
+    "sourceDatasetId": "vmra-splenic-plexus",
+    "geometryClassification": "illustrative-authored",
+    "anchorSourceIds": [
+      "FJ3640",
+      "ZA_ffb7a877189e7a"
+    ],
+    "isMeasuredAnatomy": false,
+    "coverage": "Representative exterior periarterial splenic bundles and hilar approach only; proximal celiac ganglia and deep intraparenchymal arbor are not represented.",
+    "correction": {
+      "generator": "scripts/generate_body_corrections_abdomen.mjs",
+      "modification": "Carried with the splenic artery onto its new course (each strand keeps its place around the artery); strands still pressed into the stomach or the pancreas pushed out (7401 vertices lay up to 4 mm inside the stomach).",
+      "noteKo": "비신경총은 비동맥을 따라 그린 것이라 동맥의 새 경로로 함께 옮겼습니다(가닥마다 동맥 둘레의 자리는 그대로). 위나 췌장 속에 남은 가닥은 밖으로 밀어냈습니다(원래 위 속으로 최대 4 mm)."
+    }
+  }
+]

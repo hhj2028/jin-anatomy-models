@@ -1,0 +1,1154 @@
+{
+ "accepted": true,
+ "assetPin": {
+  "path": "anatomy-research/unified-body-v42/ascending-accommodation/package/right-intestinal-block.glb",
+  "bytes": 4153608,
+  "sha256": "f7771252eb5b81c6d4e4b10b33d2d1b569347a34503c50c447dc993cc9d3ec48"
+ },
+ "sourcePins": [
+  {
+   "path": "vmra-anatomy/dist/models/z-anatomy/z-anatomy-arterial-01.glb",
+   "bytes": 9535012,
+   "sha256": "1cd5433926d4f281a944aa742f5019b28f0c05aab47b461854caa2497c1627e2"
+  },
+  {
+   "path": "vmra-anatomy/dist/models/z-anatomy/z-anatomy-lymphatic-01.glb",
+   "bytes": 1250500,
+   "sha256": "34ebdd066c33c3f40d77e29b74ba1edf21dbc944929f3e93f11b2ecc2e547c4f"
+  },
+  {
+   "path": "vmra-anatomy/dist/models/z-anatomy/z-anatomy-venous-01.glb",
+   "bytes": 4651496,
+   "sha256": "9def16383bbf851ec74b0196c79c83b17f0c3a1ab80b3273aee3644ebade962a"
+  },
+  {
+   "path": "vmra-anatomy/dist/models/z-anatomy/z-anatomy-visceral-01.glb",
+   "bytes": 5755556,
+   "sha256": "4fbd7854fd5a6d59134fce04a8d083b8e0b95c626ad8a0c803111e0a1bc0eacd"
+  }
+ ],
+ "fieldPin": {
+  "path": "anatomy-research/unified-body-v42/ascending-accommodation/final_field.py",
+  "bytes": 6645,
+  "sha256": "c12b5c57973285338cde3706c99fbbc90b9e417f6983a90f11442e62507dab3b"
+ },
+ "arraysPin": {
+  "path": "anatomy-research/unified-body-v42/ascending-accommodation/shared-field-arrays.npz",
+  "bytes": 2756446,
+  "sha256": "a4e498f99f968665737aff589969ad202f4ab239c9d6e8a596eb7c6f060b306b"
+ },
+ "proof": [
+  {
+   "id": "VMRA_RLQ_ZA_00d42af6524b4e",
+   "sourceId": "ZA_00d42af6524b4e",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "7cf7eddd428a5df7a7364f96dc18185099fc755fd031899e4dcd792850b73d09",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_ASCENDING_COLON_01",
+   "sourceId": "ZA_0346e487ef01e7",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "2178cea64a533733d6027aba563bad2c69e98e7d632393918c4d0b60c355b129",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_05a452c7b17a0a",
+   "sourceId": "ZA_05a452c7b17a0a",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "8073cf4a4a1221dbc7e7f3c7a40ba13f9655054749e6cb540a93e5ccccf656a3",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_0ce2b6e767db7b",
+   "sourceId": "ZA_0ce2b6e767db7b",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "23b70841567566211671b4f688f63016408697e56b6974dbe4e6f32ac33a9df6",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_1ecdcf3f0d7c84",
+   "sourceId": "ZA_1ecdcf3f0d7c84",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "3225d0e26fecbba5bca349d42543634c4939a472543665f1ec62e79a679504a3",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_2e38bc8b4196f9",
+   "sourceId": "ZA_2e38bc8b4196f9",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "78c2ca44c6c55d27b23f1b27b292ce7cf65e3a6cf6bf980aa81933f526bbd0d7",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_36ca5c9701a784",
+   "sourceId": "ZA_36ca5c9701a784",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "e46eb5c59f4f9743d856bc99aecd102ed2046f612d35e7546e8c764e9717cc86",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_48016fbbd40880",
+   "sourceId": "ZA_48016fbbd40880",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "2ede65626db490e83267eda9edbfa33e1d3edba59cc12906ab3c7cadc90a7445",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_4a205da0da49e4",
+   "sourceId": "ZA_4a205da0da49e4",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "78208e138958abd80ccfbf103d6a89f14d1dfd7e63ddceceb8f890a658c63750",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_4aa0606a2626d4",
+   "sourceId": "ZA_4aa0606a2626d4",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "85f70e4d3cf3bf8a9674b0684211921cc1a6fd869ebba3a41d19e0c1d420acab",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_APPENDIX_01",
+   "sourceId": "ZA_4eefc95da94c9d",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "902fe4ad1191b4d6b529e75ff2d56c43525b431cfcff1c6ab13fb3677257e20a",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_76bbd35c754f86",
+   "sourceId": "ZA_76bbd35c754f86",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "8e9216715eb5e7d3a20b61068aa048000767e7704d219367c924657366066c3f",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_87fe83238319a6",
+   "sourceId": "ZA_87fe83238319a6",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "6a4f831bddcb64c80df7fcae37a59664251d5e495390f3f20d13d2d3c17ec305",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_8814235835dbe9",
+   "sourceId": "ZA_8814235835dbe9",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "a0b8d11d646b24c5ced9cd0a505aeb7a4b0d6379fcdfe605e1131e2b47f935d6",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_9a40d49059188b",
+   "sourceId": "ZA_9a40d49059188b",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "4c6dcd64111886f8c73b8df7c1428c2759e60a291ec333abab855403dcb693ff",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_b1139d2bc8922b",
+   "sourceId": "ZA_b1139d2bc8922b",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "5c7f8e3b86a7651aad3ac213f035b4782267ddf0efe4da6aa1b588b99a43e2ee",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_JEJUNUM_01",
+   "sourceId": "ZA_b579f1c03eb459",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "0e9465c5b5da76feee3450b967ba385810953d0e41e61f7db6328659c9fda24c",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_c82d9152540e4e",
+   "sourceId": "ZA_c82d9152540e4e",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "4074366fac5b94a5ee9a1922bb0ab302a11df6ae131653ba1c38e9191f44844e",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_c8834cf6d085b1",
+   "sourceId": "ZA_c8834cf6d085b1",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "be16c4a8caedd65692c31454cd0417bd43eace3bf946d5a02b39bf9283156207",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_e0b7c6631b26ca",
+   "sourceId": "ZA_e0b7c6631b26ca",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "c2a7b8fd91d694654fe0b2f4f7d5f0545ecf815bc5311ec547b4cf34a44cb06c",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_f23a29a2a3a1ec",
+   "sourceId": "ZA_f23a29a2a3a1ec",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "ad52aa39a8b74535925be12617219f843fd42648ad0da4c46160d22d36575e5a",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_f95c73abe3b64a",
+   "sourceId": "ZA_f95c73abe3b64a",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "9f1370d08b3689351f02ee1da3b7979ad4d51895eac1b51aa63e35f4f991accf",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  },
+  {
+   "id": "VMRA_RLQ_ZA_feb117702045eb",
+   "sourceId": "ZA_feb117702045eb",
+   "positionsEqualFieldFloat32": true,
+   "triangleRowsAndCornersUnchanged": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "029235a704ee63099fcb4a5e5f80ad92ab970221a5ca3610443fac2d1380ceb9",
+     "originalMaterialsUnchanged": true,
+     "originalUvUnchanged": true
+    }
+   ]
+  }
+ ],
+ "mappingFile": "../replacement-map.json",
+ "acceptanceScope": "accepted-for-bounded-educational-composition",
+ "review": {
+  "status": "accepted-for-bounded-educational-composition",
+  "acceptedForBoundedEducationalComposition": true,
+  "assetPin": {
+   "path": "anatomy-research/unified-body-v42/ascending-accommodation/package/right-intestinal-block.glb",
+   "bytes": 4153608,
+   "sha256": "f7771252eb5b81c6d4e4b10b33d2d1b569347a34503c50c447dc993cc9d3ec48"
+  },
+  "reviewPin": {
+   "path": "anatomy-research/unified-body-v42/rectal-interface/peer-final-verdict.json",
+   "bytes": 3656,
+   "sha256": "359065838053daf0af402ad8c5d61d5facd5e97e72d1a3584da60bc6d575fa1a"
+  },
+  "rectalIndependentReviewPin": {
+   "path": "anatomy-research/unified-body-v42/rectal-independent-review/independent-final-review.json",
+   "bytes": 7949,
+   "sha256": "23f971de17ee85029db4790d5a14eaae3d359ada573d56859d7b1e4126ee627d"
+  },
+  "decision": "Accept final23 whole-source surfaces under the shared recorded field as an educational body-model accommodation. Their exact source ownership is preserved; original SRA stays fixed and is excluded from the right-intestinal field. No new isolated self-fold was identified.",
+  "evidence": {
+   "exportMeshesExact": 23,
+   "fixedUpperLowerVerticesMoved": 0,
+   "simultaneousRectalPairs": 4,
+   "simultaneousCrossingPairs": 0,
+   "strictMutualSweptBoundsRejects": 111,
+   "sourceContactPatchClassification": [
+    {
+     "name": "Appendicular artery",
+     "newTrianglePairIdentities": 2,
+     "allWithin2FaceHopsOfOriginalContact": true
+    },
+    {
+     "name": "Superior mesenteric vein",
+     "newTrianglePairIdentities": 1,
+     "allWithin2FaceHopsOfOriginalContact": true
+    },
+    {
+     "name": "Jejunum",
+     "newTrianglePairIdentities": 84,
+     "allWithin2FaceHopsOfOriginalContact": true
+    }
+   ]
+  },
+  "retainedLimits": [
+   "Educational source-derived body-model accommodation; not measured individual anatomy or clinical registration.",
+   "Native anterior-wall residual: ascending colon max sampled depth 0.986 mm over 1.118 cm2; greater omentum max sampled depth 1.937 mm over 1.542 cm2. These are retained model interpenetrations, not physiological contacts.",
+   "Existing source jejunal and vascular self-contact defects remain. Newly counted face-pair identities are confined to existing contact patches; no isolated new fold was identified.",
+   "Local shape and caliber change under the field: appendix volume ratio approximately 0.495 and appendicular artery approximately 0.511. Original dimensional or clinical caliber accuracy is not claimed.",
+   "Ascending colon is a double-wall source surface; appendix and jejunal ray chords do not establish anatomical wall thickness.",
+   "No new terminal branches, complete ileal/caecal compartment, or exact segment boundary is inferred from source names. Original superior anorectal artery remains fixed outside this field."
+  ],
+  "geometryChangedDuringFinalization": false
+ },
+ "limitations": [
+  "Educational source-derived body-model accommodation; not measured individual anatomy or clinical registration.",
+  "Native anterior-wall residual: ascending colon max sampled depth 0.986 mm over 1.118 cm2; greater omentum max sampled depth 1.937 mm over 1.542 cm2. These are retained model interpenetrations, not physiological contacts.",
+  "Existing source jejunal and vascular self-contact defects remain. Newly counted face-pair identities are confined to existing contact patches; no isolated new fold was identified.",
+  "Local shape and caliber change under the field: appendix volume ratio approximately 0.495 and appendicular artery approximately 0.511. Original dimensional or clinical caliber accuracy is not claimed.",
+  "Ascending colon is a double-wall source surface; appendix and jejunal ray chords do not establish anatomical wall thickness.",
+  "No new terminal branches, complete ileal/caecal compartment, or exact segment boundary is inferred from source names. Original superior anorectal artery remains fixed outside this field."
+ ],
+ "clearance": {
+  "generator": "scripts/generate_male_pelvis_clearance.mjs",
+  "inputPackage": "dist/models/vmra-right-intestinal-block",
+  "inputGlbSha256": "f7771252eb5b81c6d4e4b10b33d2d1b569347a34503c50c447dc993cc9d3ec48",
+  "inputGlbBytes": 4153608,
+  "method": "smooth spatial displacement field per moved surface (compact C2 Wendland kernel), normals by its Jacobian; topology, UVs and materials unchanged",
+  "toleranceMm": 0.3,
+  "marginMm": 0.5,
+  "surfaces": [
+   {
+    "meshId": "VMRA_RLQ_ZA_f23a29a2a3a1ec",
+    "nameEn": "Superior mesenteric artery",
+    "mode": "outside",
+    "sigmaMm": 4,
+    "passes": 5,
+    "movedPositions": 568,
+    "uniquePositions": 2624,
+    "maxShiftMm": 7.38,
+    "minJacobianDet": 0.236,
+    "jacobianDetP01": 0.25,
+    "reflectedObstacles": false,
+    "before": [
+     {
+      "surface": "VMRA_BC_ZA_2a06b78a9d7555",
+      "nameEn": "Stomach",
+      "points": 39,
+      "maxDepthMm": 6.92,
+      "yMm": [
+       1116.65,
+       1119.77
+      ]
+     },
+     {
+      "surface": "VMRA_BC_ZA_e46a92e6cc0bf8",
+      "nameEn": "Pancreas",
+      "points": 64,
+      "maxDepthMm": 3.37,
+      "yMm": [
+       1094.08,
+       1125.89
+      ]
+     }
+    ],
+    "residual": []
+   },
+   {
+    "meshId": "VMRA_RLQ_ZA_f95c73abe3b64a",
+    "nameEn": "Marginal artery",
+    "mode": "outside",
+    "sigmaMm": 4,
+    "passes": 5,
+    "movedPositions": 188,
+    "uniquePositions": 2008,
+    "maxShiftMm": 7.29,
+    "minJacobianDet": 0.398,
+    "jacobianDetP01": 0.408,
+    "reflectedObstacles": false,
+    "before": [
+     {
+      "surface": "VMRA_BC_ZA_2a06b78a9d7555",
+      "nameEn": "Stomach",
+      "points": 79,
+      "maxDepthMm": 6.92,
+      "yMm": [
+       1138.04,
+       1140.53
+      ]
+     }
+    ],
+    "residual": []
+   },
+   {
+    "meshId": "VMRA_RLQ_ZA_4aa0606a2626d4",
+    "nameEn": "Superior mesenteric vein",
+    "mode": "outside",
+    "sigmaMm": 5,
+    "passes": 5,
+    "movedPositions": 195,
+    "uniquePositions": 1192,
+    "maxShiftMm": 7.37,
+    "minJacobianDet": 0.783,
+    "jacobianDetP01": 0.784,
+    "reflectedObstacles": false,
+    "before": [
+     {
+      "surface": "VMRA_BC_ZA_e46a92e6cc0bf8",
+      "nameEn": "Pancreas",
+      "points": 100,
+      "maxDepthMm": 5.75,
+      "yMm": [
+       1107.22,
+       1138.89
+      ]
+     }
+    ],
+    "residual": []
+   },
+   {
+    "meshId": "VMRA_RLQ_ZA_4aa0606a2626d4",
+    "nameEn": "Superior mesenteric vein",
+    "mode": "relay",
+    "relay": {
+     "confluenceMm": "1.2,1135.0,26.0",
+     "confluenceFrom": "vmra-body-corrections-abdomen manifest checks.VMRA_BC_ZA_01c71d94edd190.confluence",
+     "keptBelowMm": "-12.0,1090.8,50.0",
+     "relaidArcMm": 74.7,
+     "courseLengthMm": 53.07,
+     "tubeRadiusMm": 3.01,
+     "courseMinBendRadiusMm": 3.83,
+     "flippedFaces": [],
+     "endCentreToConfluenceMm": 0,
+     "topMm": "2.7,1135.1,25.9",
+     "joinSignedDistanceMm": 11.48,
+     "centrelineMm": [
+      {
+       "at": "-12.0,1090.8,50.0",
+       "ivcAortaGapMm": 12.52,
+       "avoidGapMm": 0.19,
+       "lieDepthMm": -2.99
+      },
+      {
+       "at": "-11.9,1092.6,49.2",
+       "ivcAortaGapMm": 11.53,
+       "avoidGapMm": 0.15,
+       "lieDepthMm": -2.04
+      },
+      {
+       "at": "-11.9,1094.0,47.9",
+       "ivcAortaGapMm": 10.68,
+       "avoidGapMm": 0.15,
+       "lieDepthMm": -1.49
+      },
+      {
+       "at": "-11.7,1095.3,46.3",
+       "ivcAortaGapMm": 9.37,
+       "avoidGapMm": -0.46,
+       "lieDepthMm": -0.63
+      },
+      {
+       "at": "-11.5,1096.7,44.9",
+       "ivcAortaGapMm": 7.99,
+       "avoidGapMm": 0.03,
+       "lieDepthMm": -0.19
+      },
+      {
+       "at": "-11.1,1098.2,43.7",
+       "ivcAortaGapMm": 6.49,
+       "avoidGapMm": -0.01,
+       "lieDepthMm": 0.05
+      },
+      {
+       "at": "-10.6,1099.9,42.6",
+       "ivcAortaGapMm": 5.49,
+       "avoidGapMm": -0.01,
+       "lieDepthMm": -0.07
+      },
+      {
+       "at": "-10.1,1101.5,41.6",
+       "ivcAortaGapMm": 4.51,
+       "avoidGapMm": 0.19,
+       "lieDepthMm": -1.05
+      },
+      {
+       "at": "-9.5,1103.2,40.7",
+       "ivcAortaGapMm": 3.74,
+       "avoidGapMm": 0.53,
+       "lieDepthMm": 0.09
+      },
+      {
+       "at": "-8.8,1104.8,39.8",
+       "ivcAortaGapMm": 3.51,
+       "avoidGapMm": 0.67,
+       "lieDepthMm": 1.01
+      },
+      {
+       "at": "-8.1,1106.5,39.0",
+       "ivcAortaGapMm": 2.71,
+       "avoidGapMm": 1.46,
+       "lieDepthMm": 2.51
+      },
+      {
+       "at": "-7.4,1108.1,38.1",
+       "ivcAortaGapMm": 1.99,
+       "avoidGapMm": 1.49,
+       "lieDepthMm": 4.51
+      },
+      {
+       "at": "-6.7,1109.8,37.2",
+       "ivcAortaGapMm": 1.29,
+       "avoidGapMm": 0.83,
+       "lieDepthMm": 5.19
+      },
+      {
+       "at": "-5.9,1111.5,36.3",
+       "ivcAortaGapMm": 1.05,
+       "avoidGapMm": 1.02,
+       "lieDepthMm": 5.7
+      },
+      {
+       "at": "-5.2,1113.1,35.5",
+       "ivcAortaGapMm": 0.6,
+       "avoidGapMm": 0.67,
+       "lieDepthMm": 5.46
+      },
+      {
+       "at": "-4.4,1114.8,34.8",
+       "ivcAortaGapMm": 0.6,
+       "avoidGapMm": 0.67,
+       "lieDepthMm": 5.84
+      },
+      {
+       "at": "-3.6,1116.6,34.3",
+       "ivcAortaGapMm": 0.9,
+       "avoidGapMm": 0.53,
+       "lieDepthMm": 6.21
+      },
+      {
+       "at": "-2.8,1118.3,33.8",
+       "ivcAortaGapMm": 1.23,
+       "avoidGapMm": 0.49,
+       "lieDepthMm": 5.97
+      },
+      {
+       "at": "-2.4,1120.1,33.1",
+       "ivcAortaGapMm": 0.56,
+       "avoidGapMm": 0.53,
+       "lieDepthMm": 5.75
+      },
+      {
+       "at": "-1.9,1121.9,32.2",
+       "ivcAortaGapMm": 0.19,
+       "avoidGapMm": 0.35,
+       "lieDepthMm": 5.3
+      },
+      {
+       "at": "-1.3,1123.6,31.3",
+       "ivcAortaGapMm": 0.63,
+       "avoidGapMm": 0.53,
+       "lieDepthMm": 5.51
+      },
+      {
+       "at": "-0.6,1125.2,30.4",
+       "ivcAortaGapMm": 0.53,
+       "avoidGapMm": 0.73,
+       "lieDepthMm": 5.07
+      },
+      {
+       "at": "0.1,1126.8,29.3",
+       "ivcAortaGapMm": 0.35,
+       "avoidGapMm": 0.83,
+       "lieDepthMm": 4.59
+      },
+      {
+       "at": "0.6,1128.5,28.4",
+       "ivcAortaGapMm": 0.35,
+       "avoidGapMm": 1.11,
+       "lieDepthMm": 4.51
+      },
+      {
+       "at": "0.9,1130.3,27.6",
+       "ivcAortaGapMm": 0.49,
+       "avoidGapMm": 1.97,
+       "lieDepthMm": 4.01
+      },
+      {
+       "at": "1.0,1132.2,26.9",
+       "ivcAortaGapMm": 0.35,
+       "avoidGapMm": 3.36,
+       "lieDepthMm": 4.01
+      },
+      {
+       "at": "1.1,1134.1,26.3",
+       "ivcAortaGapMm": 0.35,
+       "avoidGapMm": 4.96,
+       "lieDepthMm": 3.87
+      },
+      {
+       "at": "1.2,1135.0,26.0",
+       "ivcAortaGapMm": 0.15,
+       "avoidGapMm": 5.18,
+       "lieDepthMm": 3.51
+      }
+     ]
+    },
+    "passes": 0,
+    "movedPositions": 222,
+    "uniquePositions": 1192,
+    "maxShiftMm": 18.09,
+    "minJacobianDet": 0.321,
+    "jacobianDetP01": 0.483,
+    "reflectedObstacles": false,
+    "before": [
+     {
+      "surface": "ZA_1a20be2278b84c",
+      "nameEn": "Inferior vena cava (abdominal part)",
+      "points": 52,
+      "maxDepthMm": 3.45,
+      "yMm": [
+       1106.24,
+       1145.07
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_f23a29a2a3a1ec",
+      "nameEn": "Superior mesenteric artery",
+      "points": 56,
+      "maxDepthMm": 2.55,
+      "yMm": [
+       985.29,
+       1124.45
+      ]
+     },
+     {
+      "surface": "ZA_89c871621ecb90",
+      "nameEn": "Abdominal aorta",
+      "points": 7,
+      "maxDepthMm": 0.92,
+      "yMm": [
+       1123.88,
+       1130.95
+      ]
+     }
+    ],
+    "residual": [
+     {
+      "surface": "VMRA_BC_ZA_e46a92e6cc0bf8",
+      "nameEn": "Pancreas",
+      "points": 135,
+      "maxDepthMm": 4.93,
+      "yMm": [
+       1106.32,
+       1135.13
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_f23a29a2a3a1ec",
+      "nameEn": "Superior mesenteric artery",
+      "points": 28,
+      "maxDepthMm": 0.76,
+      "yMm": [
+       985.29,
+       1003.61
+      ]
+     }
+    ]
+   },
+   {
+    "meshId": "VMRA_ASCENDING_COLON_01",
+    "nameEn": "Ascending colon",
+    "mode": "outside",
+    "sigmaMm": 8,
+    "passes": 4,
+    "movedPositions": 1854,
+    "uniquePositions": 8758,
+    "maxShiftMm": 9.3,
+    "minJacobianDet": 0.394,
+    "jacobianDetP01": 0.432,
+    "reflectedObstacles": false,
+    "before": [
+     {
+      "surface": "VMRA_BC_ZA_cf69dad3c0b6de",
+      "nameEn": "Right Kidney",
+      "points": 392,
+      "maxDepthMm": 9.03,
+      "yMm": [
+       1047.09,
+       1098.12
+      ]
+     }
+    ],
+    "residual": []
+   },
+   {
+    "meshId": "VMRA_RLQ_ZA_8814235835dbe9",
+    "nameEn": "Duodenum",
+    "mode": "yield",
+    "sigmaMm": 6,
+    "passes": 13,
+    "movedPositions": 775,
+    "uniquePositions": 887,
+    "maxShiftMm": 12.03,
+    "minJacobianDet": 0.009,
+    "jacobianDetP01": 0.087,
+    "reflectedObstacles": false,
+    "before": [
+     {
+      "surface": "VMRA_BC_ZA_a9eb87c2e4d6c7",
+      "nameEn": "Anterior inferior pancreaticoduodenal artery",
+      "points": 175,
+      "maxDepthMm": 10.13,
+      "yMm": [
+       1122.84,
+       1134.14
+      ]
+     },
+     {
+      "surface": "VMRA_BC_ZA_673937074ca284",
+      "nameEn": "Right gastro-omental vein",
+      "points": 230,
+      "maxDepthMm": 9.73,
+      "yMm": [
+       1110.95,
+       1134.62
+      ]
+     },
+     {
+      "surface": "VMRA_BC_ZA_a62944068b8f6d",
+      "nameEn": "Lateral aortic nodes",
+      "points": 86,
+      "maxDepthMm": 7.73,
+      "yMm": [
+       1052.81,
+       1055.36
+      ]
+     },
+     {
+      "surface": "VMRA_BC_ZA_41e1ef50bbcaf2",
+      "nameEn": "Pre-aortic nodes",
+      "points": 86,
+      "maxDepthMm": 7.34,
+      "yMm": [
+       1057.42,
+       1059.98
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_f23a29a2a3a1ec",
+      "nameEn": "Superior mesenteric artery",
+      "points": 226,
+      "maxDepthMm": 7.18,
+      "yMm": [
+       1052.53,
+       1094.94
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_b1139d2bc8922b",
+      "nameEn": "Middle colic vein",
+      "points": 411,
+      "maxDepthMm": 6.19,
+      "yMm": [
+       1060.25,
+       1113.92
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_87fe83238319a6",
+      "nameEn": "Ileocolic artery",
+      "points": 45,
+      "maxDepthMm": 5.93,
+      "yMm": [
+       1045.44,
+       1057.2
+      ]
+     },
+     {
+      "surface": "VMRA_BC_ZA_7f0e283b8b4651",
+      "nameEn": "Lateral caval nodes",
+      "points": 86,
+      "maxDepthMm": 5.29,
+      "yMm": [
+       1052.81,
+       1055.36
+      ]
+     },
+     {
+      "surface": "ZA_1a20be2278b84c",
+      "nameEn": "Inferior vena cava (abdominal part)",
+      "points": 3,
+      "maxDepthMm": 5,
+      "yMm": [
+       1058.21,
+       1067.1
+      ]
+     },
+     {
+      "surface": "ZA_89c871621ecb90",
+      "nameEn": "Abdominal aorta",
+      "points": 22,
+      "maxDepthMm": 3.45,
+      "yMm": [
+       1057.28,
+       1092.01
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_4a205da0da49e4",
+      "nameEn": "Right colic artery",
+      "points": 114,
+      "maxDepthMm": 3.28,
+      "yMm": [
+       1060.34,
+       1069.61
+      ]
+     },
+     {
+      "surface": "ZA_d8424882fe5df7",
+      "nameEn": "Middle colic nodes",
+      "points": 85,
+      "maxDepthMm": 2.86,
+      "yMm": [
+       1110.55,
+       1113.11
+      ]
+     },
+     {
+      "surface": "VMRA_GASTRIC_FJ3409",
+      "nameEn": "Anterior superior pancreaticoduodenal artery",
+      "points": 28,
+      "maxDepthMm": 2.1,
+      "yMm": [
+       1124.35,
+       1130.7
+      ]
+     },
+     {
+      "surface": "VMRA_GASTRIC_FJ3557",
+      "nameEn": "Posterior superior pancreaticoduodenal artery",
+      "points": 37,
+      "maxDepthMm": 1.57,
+      "yMm": [
+       1124.82,
+       1129.9
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_76bbd35c754f86",
+      "nameEn": "Right colic vein",
+      "points": 12,
+      "maxDepthMm": 1.23,
+      "yMm": [
+       1064.15,
+       1065.43
+      ]
+     },
+     {
+      "surface": "VMRA_BC_ZA_69f3fab83d8e1b",
+      "nameEn": "Intermediate lumbar nodes",
+      "points": 24,
+      "maxDepthMm": 1.13,
+      "yMm": [
+       1053.43,
+       1055.38
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_4aa0606a2626d4",
+      "nameEn": "Superior mesenteric vein",
+      "points": 15,
+      "maxDepthMm": 1.09,
+      "yMm": [
+       1046.51,
+       1061.43
+      ]
+     },
+     {
+      "surface": "VMRA_BC_ZA_b47a9eb01b1aff",
+      "nameEn": "Precaval nodes",
+      "points": 17,
+      "maxDepthMm": 0.91,
+      "yMm": [
+       1050.05,
+       1051.16
+      ]
+     },
+     {
+      "surface": "ZA_ec46aa019b5338",
+      "nameEn": "Middle colic artery",
+      "points": 9,
+      "maxDepthMm": 0.71,
+      "yMm": [
+       1112.17,
+       1113.59
+      ]
+     }
+    ],
+    "residual": [
+     {
+      "surface": "ZA_89c871621ecb90",
+      "nameEn": "Abdominal aorta",
+      "points": 1,
+      "maxDepthMm": 0.34,
+      "yMm": [
+       1092.01,
+       1092.01
+      ]
+     }
+    ],
+    "clearOf": {
+     "before": [
+      {
+       "surface": "VMRA_RLQ_ZA_f23a29a2a3a1ec",
+       "nameEn": "Superior mesenteric artery",
+       "points": 1,
+       "maxDepthMm": 0.75,
+       "yMm": [
+        1088.56,
+        1088.56
+       ]
+      }
+     ],
+     "residual": [],
+     "passes": 1
+    }
+   },
+   {
+    "meshId": "VMRA_JEJUNUM_01",
+    "nameEn": "Jejunum",
+    "mode": "yield",
+    "sigmaMm": 6,
+    "passes": 41,
+    "movedPositions": 5340,
+    "uniquePositions": 13836,
+    "maxShiftMm": 12.66,
+    "minJacobianDet": 0.058,
+    "jacobianDetP01": 0.11,
+    "reflectedObstacles": false,
+    "before": [
+     {
+      "surface": "ZA_ac964242453274",
+      "nameEn": "Left Inferior epigastric vein",
+      "points": 82,
+      "maxDepthMm": 5.34,
+      "yMm": [
+       925.92,
+       946.65
+      ]
+     },
+     {
+      "surface": "VMRA_BC_ZA_3f4e9750aae5ad",
+      "nameEn": "Left Inferior epigastric artery",
+      "points": 159,
+      "maxDepthMm": 5.18,
+      "yMm": [
+       907.37,
+       946.81
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_2e38bc8b4196f9",
+      "nameEn": "Paracolic superior mesenteric nodes",
+      "points": 212,
+      "maxDepthMm": 5.18,
+      "yMm": [
+       965.01,
+       1071.2
+      ]
+     },
+     {
+      "surface": "ZA_ad0968ef15ca8b",
+      "nameEn": "Right Inferior epigastric vein",
+      "points": 25,
+      "maxDepthMm": 4.24,
+      "yMm": [
+       922.61,
+       927.52
+      ]
+     },
+     {
+      "surface": "ZA_46cd6283957df3",
+      "nameEn": "Left Genital branch of genitofemoral nerve",
+      "points": 32,
+      "maxDepthMm": 3.49,
+      "yMm": [
+       898.17,
+       910.85
+      ]
+     },
+     {
+      "surface": "VMRA_BC_ZA_89682bafc39c1a",
+      "nameEn": "Right Inferior epigastric artery",
+      "points": 24,
+      "maxDepthMm": 1.63,
+      "yMm": [
+       924.04,
+       938.05
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_f23a29a2a3a1ec",
+      "nameEn": "Superior mesenteric artery",
+      "points": 48,
+      "maxDepthMm": 1.36,
+      "yMm": [
+       1071.33,
+       1081.54
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_48016fbbd40880",
+      "nameEn": "Juxta-intestinal mesenteric nodes",
+      "points": 59,
+      "maxDepthMm": 0.88,
+      "yMm": [
+       916.47,
+       1061.16
+      ]
+     }
+    ],
+    "residual": [
+     {
+      "surface": "VMRA_BC_ZA_89682bafc39c1a",
+      "nameEn": "Right Inferior epigastric artery",
+      "points": 2,
+      "maxDepthMm": 0.71,
+      "yMm": [
+       926.06,
+       927.58
+      ]
+     },
+     {
+      "surface": "ZA_ad0968ef15ca8b",
+      "nameEn": "Right Inferior epigastric vein",
+      "points": 5,
+      "maxDepthMm": 0.47,
+      "yMm": [
+       924.21,
+       926.63
+      ]
+     },
+     {
+      "surface": "VMRA_RLQ_ZA_48016fbbd40880",
+      "nameEn": "Juxta-intestinal mesenteric nodes",
+      "points": 5,
+      "maxDepthMm": 0.4,
+      "yMm": [
+       930.62,
+       931.33
+      ]
+     }
+    ],
+    "clearOf": {
+     "before": [
+      {
+       "surface": "VMRA_RLQ_ZA_f23a29a2a3a1ec",
+       "nameEn": "Superior mesenteric artery",
+       "points": 1,
+       "maxDepthMm": 0.83,
+       "yMm": [
+        1083.69,
+        1083.69
+       ]
+      }
+     ],
+     "residual": [],
+     "passes": 1
+    }
+   }
+  ]
+ }
+}

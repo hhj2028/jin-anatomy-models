@@ -2,7 +2,7 @@
   "sourceUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
   "licenseSourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International; registration context: Z-Anatomy, CC BY-SA 4.0. Full source notices retained in ORIGINAL_BP_ATTRIBUTION.txt and ORIGINAL_Z_ATTRIBUTION.txt.",
-  "dataset": "VMRA registered gastric arteries",
+  "dataset": "Registered gastric arteries",
   "datasetId": "vmra-gastric-arterial",
   "license": "CC-BY-SA-4.0",
   "sourceOriginalDatasetId": "bodyparts3d",

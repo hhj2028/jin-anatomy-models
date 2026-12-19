@@ -1,0 +1,73 @@
+{
+  "dataset": "Illustrative inferior mesenteric plexus",
+  "datasetId": "vmra-inferior-mesenteric-plexus",
+  "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+  "license": "CC BY-SA 4.0; retain supplied BodyParts3D upstream notice",
+  "licenseSourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "JIN Anatomy Studio (2026); Z-Anatomy / BodyParts3D source geometry credits retained.",
+  "modifications": "New illustrative nerve surfaces follow external corridors derived from original inferior mesenteric, left-colic and sigmoid arterial surfaces. Neural departures toward the composed compound bowel wall, thread positions, thickness and junctions are authored. This is not measured nerve segmentation. Original anatomical files remain unchanged. Corrected copy (2026-12-02, scripts/generate_body_corrections_abdomen.mjs, input: the unchanged package dist/models/vmra-inferior-mesenteric-plexus): VMRA_SIGMOID_AUTONOMIC_PATH_01 (Sigmoid sympathetic pathway): Moved with the sigmoid arteries it follows, where they were carried 5 mm forward off the left psoas major at the pelvic brim into the sigmoid mesocolon (each vertex by the weighted move of the artery surface within 9 mm of it), so that it keeps lying on them; the rest of the path is unchanged.",
+  "coordinates": {
+    "up": "+Y",
+    "front": "+Z",
+    "left": "+X",
+    "units": "metres",
+    "bounds": [
+      [
+        0.007984776981174946,
+        0.9568096399307251,
+        0.011430058628320694
+      ],
+      [
+        0.07554852962493896,
+        1.0624297857284546,
+        0.03936938941478729
+      ]
+    ],
+    "sourceToApp": "Identity in the existing composed body frame"
+  },
+  "geometryMeshCount": 3,
+  "structureCount": 4,
+  "triangleCount": 19440,
+  "totalGlbBytes": 469644,
+  "geometryFile": "meshes.json",
+  "structuresFile": "structures.json",
+  "anatomicalRepresentation": "illustrative-pathway",
+  "chunks": [
+    {
+      "file": "left-colonic-plexus.glb",
+      "system": "nervous",
+      "bytes": 469644,
+      "meshCount": 3,
+      "meshIds": [
+        "VMRA_IMA_PLEXUS_01",
+        "VMRA_LEFT_COLIC_AUTONOMIC_PATH_01",
+        "VMRA_SIGMOID_AUTONOMIC_PATH_01"
+      ],
+      "sha256": "9e40179b93268e315edcf8cc3c1fba23acc59c8231157926597d2a15248c2334"
+    }
+  ],
+  "limitations": [
+    "Representative regional sympathetic contribution toward the descending and sigmoid regions of one intact compound bowel surface. Exact nerve fibers, caliber, complete innervation and a sharp internal territorial boundary are not measured or claimed. Upstream neural connections, pelvic parasympathetic pathways and intramural branches are not represented.",
+    "The displayed IMA regional path does not include its upstream origin. No proximal nerve origin is implied."
+  ],
+  "provenanceFile": "source-provenance.json",
+  "correction": {
+    "generator": "scripts/generate_body_corrections_abdomen.mjs",
+    "inputPackage": "dist/models/vmra-inferior-mesenteric-plexus",
+    "meshes": [
+      {
+        "id": "VMRA_SIGMOID_AUTONOMIC_PATH_01",
+        "modification": "Moved with the sigmoid arteries it follows, where they were carried 5 mm forward off the left psoas major at the pelvic brim into the sigmoid mesocolon (each vertex by the weighted move of the artery surface within 9 mm of it), so that it keeps lying on them; the rest of the path is unchanged.",
+        "checks": {
+          "clearance": {},
+          "hugging": {
+            "vertices": 4372,
+            "beforeMaxMm": 2.99,
+            "afterMaxMm": 2.9,
+            "largestChangeMm": 0.76
+          }
+        }
+      }
+    ]
+  }
+}

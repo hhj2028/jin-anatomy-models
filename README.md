@@ -1,6 +1,6 @@
 # JIN Anatomy Studio — model data
 
-The 3D model data shipped in [JIN Anatomy Studio](https://github.com/hhj2028/jin-anatomy-studio) 1.0.26, published so that anyone can reuse it under the same terms as its sources. This repository holds **model data only**; the application code is not included.
+The 3D model data shipped in [JIN Anatomy Studio](https://github.com/hhj2028/jin-anatomy-studio) 1.0.32, published so that anyone can reuse it under the same terms as its sources. This repository holds **model data only**; the application code is not included.
 
 ## Licence
 
@@ -25,17 +25,19 @@ The scripts that made these changes are in `tools/`.
 
 Geometry is Draco-compressed glTF (`.glb`, extension `KHR_draco_mesh_compression`), metres, +Y up, +Z front, +X left. Each package has `manifest.json` (chunks, sha256, coordinate notes), `meshes.json` (per-surface metadata and licence) and `structures.json` (named hierarchy).
 
-## Packages (94)
+## Packages (118)
 
 | Package | Source | Licences |
 |---|---|---|
 | `bodyparts3d` | BodyParts3D | CC BY 4.0 |
 | `bp-body-hepatic-veins` | BodyParts3D | CC BY 4.0 |
 | `bp-body-orbital-nerves` | BodyParts3D | CC BY 4.0 |
+| `du-vhf-female-hip` | Visible Human Female hip and pelvic wall (University of Denver) | CC BY 4.0 |
 | `hra-female` | HRA Female Pelvis | CC BY 4.0 |
 | `hra-female-abdomen` | HRA Female Hepatobiliary | CC BY 4.0 |
 | `hra-female-cardiac` | HRA Female Cardiac Reference | CC BY 4.0 |
 | `hra-female-respiratory` | HRA Female Lungs and Airways | CC BY 4.0 |
+| `hra-female-skin` | HRA female skin (pelvis and upper thighs) | CC BY 4.0 |
 | `hra-female-viscera` | HRA Female Colonic and Renal Continuation | CC BY 4.0 |
 | `inner-ear-labyrinth` | Human Bony Labyrinth (Wimmer et al. 2019) | CC BY 4.0 |
 | `open3d-aligned-overview` | Open3D Anatomy — Aligned right-sided overview | CC BY-SA 4.0 |
@@ -47,26 +49,47 @@ Geometry is Draco-compressed glTF (`.glb`, extension `KHR_draco_mesh_compression
 | `open3d-spinal-cord` | Open3D Anatomy — Spinal cord section | CC BY-SA 4.0 |
 | `sparc-f002-vagus-independent` | SPARC f002 Left Vagus — reconstructed specimen course | CC BY 4.0 |
 | `vmra-axillary-boundary` | Right Axillary vein · Source-derived boundary | CC BY-SA 4.0 |
+| `vmra-body-corrections-abdomen` | Abdomen: corrected source surfaces | CC BY 4.0, CC BY-SA 4.0 |
+| `vmra-body-corrections-arm` | Upper limb: corrected source surfaces | CC BY-SA 4.0 |
+| `vmra-body-corrections-head` | Head and neck: corrected source surfaces | CC BY-SA 4.0 |
+| `vmra-body-corrections-leg` | Lower limb: corrected source surfaces | CC BY-SA 4.0 |
+| `vmra-body-corrections-pelvic-open3d` | Pelvis: corrected Open3D pelvic-floor surfaces | CC BY-SA 4.0 |
+| `vmra-body-corrections-pelvic-wall` | Pelvic wall: corrected vessels and nerves | CC BY-SA 4.0 |
+| `vmra-body-corrections-pelvis` | Pelvis: corrected source surfaces | CC BY-SA 4.0 |
+| `vmra-body-corrections-thorax` | Thorax: corrected source surfaces | CC BY-SA 4.0 |
 | `vmra-cardiac-aortic-root` | Ascending aorta — source-derived accommodation | CC BY-SA 4.0 |
 | `vmra-cardiac-block` | Cardiac block — source-derived placement | CC BY-SA 4.0 |
 | `vmra-coupled-central-veins` | Central venous course accommodation | CC BY-SA 4.0 |
-| `vmra-duodenal-plexus` | VMRA illustrative lower-duodenal autonomic branches | CC BY-SA 4.0 |
-| `vmra-female-ovarian-supply` | VMRA illustrative female ovarian neurovascular courses | CC BY 4.0 |
-| `vmra-female-pelvic-nerves` | VMRA illustrative female pelvic autonomic courses | CC BY 4.0 |
-| `vmra-gastric-arterial` | VMRA registered gastric arteries | CC BY-SA 4.0 |
-| `vmra-inferior-mesenteric-plexus` | VMRA illustrative inferior mesenteric plexus | CC BY-SA 4.0 |
-| `vmra-lower-bowel` | VMRA source-derived lower bowel | CC BY-SA 4.0 |
-| `vmra-mesenteric-plexus` | VMRA illustrative superior mesenteric plexus | CC BY-SA 4.0 |
-| `vmra-pancreatic-atlas` | VMRA pancreatic branch atlas | CC BY-SA 4.0 |
-| `vmra-pancreatic-plexus` | VMRA illustrative pancreatic-head autonomic pathway | CC BY-SA 4.0 |
+| `vmra-duodenal-plexus` | Illustrative lower-duodenal autonomic branches | CC BY-SA 4.0 |
+| `vmra-female-external-genitalia` | Illustrative female external genitalia | CC BY 4.0 |
+| `vmra-female-gluteal-nerves` | Illustrative female gluteal and pudendal nerves | CC BY 4.0 |
+| `vmra-female-hra-corrections` | HRA United Female pelvic surfaces, corrected copies | CC BY 4.0 |
+| `vmra-female-ovarian-supply` | Illustrative female ovarian neurovascular courses | CC BY 4.0 |
+| `vmra-female-pelvic-nerves` | Illustrative female pelvic autonomic courses | CC BY 4.0 |
+| `vmra-female-pelvic-support` | Female pelvic vessels, nerves, nodes and ligaments registered from the connected body | CC BY-SA 4.0 |
+| `vmra-female-pelvic-vessels` | Illustrative female pelvic vessels | CC BY 4.0 |
+| `vmra-female-perineal-membrane` | Illustrative female perineal membrane | CC BY 4.0 |
+| `vmra-female-peritoneum` | Illustrative female pelvic peritoneum and uterine ligaments | CC BY 4.0 |
+| `vmra-female-trunk-wall` | Female lower trunk wall and lumbar spine registered from the connected body | CC BY-SA 4.0 |
+| `vmra-gastric-arterial` | Registered gastric arteries | CC BY-SA 4.0 |
+| `vmra-gastric-arterial-clear` | Registered gastric arteries | CC BY-SA 4.0 |
+| `vmra-inferior-mesenteric-plexus` | Illustrative inferior mesenteric plexus | CC BY-SA 4.0 |
+| `vmra-inferior-mesenteric-plexus-clear` | Illustrative inferior mesenteric plexus | CC BY-SA 4.0 |
+| `vmra-lower-bowel` | Source-derived lower bowel | CC BY-SA 4.0 |
+| `vmra-lower-bowel-clear` | Source-derived lower bowel | CC BY-SA 4.0 |
+| `vmra-mesenteric-plexus` | Illustrative superior mesenteric plexus | CC BY-SA 4.0 |
+| `vmra-pancreatic-atlas` | pancreatic branch atlas | CC BY-SA 4.0 |
+| `vmra-pancreatic-plexus` | Illustrative pancreatic-head autonomic pathway | CC BY-SA 4.0 |
 | `vmra-proximal-vascular` | Proximal vascular source accommodation | CC BY-SA 4.0 |
 | `vmra-pulmonary-lobes-veins` | Pulmonary lobes and venous branches — source-derived placement | CC BY-SA 4.0 |
-| `vmra-rectal-interface` | VMRA source-derived native rectal interfaces | CC BY-SA 4.0 |
-| `vmra-right-intestinal-block` | VMRA source-derived right intestinal block | CC BY-SA 4.0 |
-| `vmra-splenic-plexus` | VMRA illustrative splenic plexus | CC BY-SA 4.0 |
+| `vmra-rectal-interface-clear` | Source-derived native rectal interfaces | CC BY-SA 4.0 |
+| `vmra-right-intestinal-block-clear` | Source-derived right intestinal block | CC BY-SA 4.0 |
+| `vmra-splenic-plexus` | Illustrative splenic plexus | CC BY-SA 4.0 |
+| `vmra-splenic-plexus-clear` | Illustrative splenic plexus | CC BY-SA 4.0 |
 | `vmra-subclavian-boundary` | Right subclavian vein · Source-derived boundary | CC BY-SA 4.0 |
 | `vmra-thoracic-arterial-source` | Z-Anatomy | CC BY-SA 4.0 |
 | `vmra-thoracic-venous-source` | Original proximal venous supports | CC BY-SA 4.0 |
+| `wu2020-female-pelvic-floor` | Female pelvic floor and perineum (Wu et al. 2020) | CC BY 4.0 |
 | `z-anatomy` | Z-Anatomy | CC BY 4.0, CC BY-SA 4.0 |
 | `z-body-abdomen` | Z-Anatomy | CC BY-SA 4.0 |
 | `z-body-accessory-viscera` | Z-Anatomy | CC BY-SA 4.0 |
@@ -117,6 +140,7 @@ Geometry is Draco-compressed glTF (`.glb`, extension `KHR_draco_mesh_compression
 | `z-body-right-trunk` | Z-Anatomy | CC BY-SA 4.0 |
 | `z-body-right-upper-limb-nerves` | Z-Anatomy | CC BY-SA 4.0 |
 | `z-body-right-upper-limb-veins` | Z-Anatomy | CC BY-SA 4.0 |
+| `z-body-spinal-tracts` | Z-Anatomy | CC BY-SA 4.0 |
 | `z-body-submental-arteries` | Z-Anatomy | CC BY-SA 4.0 |
 | `z-body-testicular-vessels` | Z-Anatomy | CC BY-SA 4.0 |
 | `z-body-urinary-ducts` | Z-Anatomy | CC BY-SA 4.0 |

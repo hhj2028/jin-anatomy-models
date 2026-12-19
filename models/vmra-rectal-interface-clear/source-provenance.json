@@ -1,0 +1,733 @@
+{
+ "accepted": true,
+ "classification": "source-derived distal accommodation",
+ "sourcePins": [
+  {
+   "path": "vmra-anatomy/dist/models/open3d-pelvicfloor/open3d-pelvicfloor-arterial-01.glb",
+   "bytes": 362372,
+   "sha256": "2dea1ec0284277fd7111ddb0b678126e9c465a372bd88d8a4d74610cb78dae54"
+  },
+  {
+   "path": "vmra-anatomy/dist/models/open3d-pelvicfloor/open3d-pelvicfloor-nervous-01.glb",
+   "bytes": 781396,
+   "sha256": "9770ccd94bd298aca539c0f36b0f946d1142141e0220e235f9a7f29ddf69cfd7"
+  },
+  {
+   "path": "vmra-anatomy/dist/models/open3d-pelvicfloor/open3d-pelvicfloor-venous-01.glb",
+   "bytes": 208804,
+   "sha256": "be92904aa9cfe2bb91e2cee91e8ce392260830f98e216d5b36d8148953193a33"
+  },
+  {
+   "path": "vmra-anatomy/dist/models/open3d-pelvicfloor/ATTRIBUTION.txt",
+   "bytes": 1442,
+   "sha256": "e61600ac5011f58dc648e288cc22d21e4ccef6466e31c9dd058d1f3e380c4172"
+  },
+  {
+   "path": "vmra-anatomy/dist/models/open3d-pelvicfloor/CREDITS.json",
+   "bytes": 1692,
+   "sha256": "a45e8ff498adb6d1a90b7af9c98ea8fdccce13409452fbd38fab6919ae780de3"
+  },
+  {
+   "path": "anatomy-research/unified-body-v42/rectal-interface/candidate-arrays.npz",
+   "bytes": 1273966,
+   "sha256": "dd6a2983a5652c8d302539e4389cb878da2939eeaef2f8ec53c1d3bd648378a6"
+  },
+  {
+   "path": "anatomy-research/unified-body-v42/rectal-interface/candidate-stage.json",
+   "bytes": 513727,
+   "sha256": "aa2e71d49ad4ae2d40faeb53129c1866122f6bdbf2c7977e0bc61b82af2e0ff9"
+  }
+ ],
+ "sourceProofs": [
+  {
+   "sourceId": "O3D_3f72da578e362b",
+   "id": "VMRA_RIGHT_MIDDLE_RECTAL_ARTERY_01",
+   "positionsExactAuditedFloat32": true,
+   "sourceTriangleRowsAndCornersExact": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "0b2d8239436196875713a4a508abfb7f134c08def9d677df8e5e82a8546e38a2",
+     "materialExact": true,
+     "originalUvExact": true,
+     "normalJacobianUpdatedVertices": 1128,
+     "attributes": {
+      "POSITION": {
+       "count": 1864,
+       "sha256": "c54db222fa145b6f94e30390d131432b935391068c6f4a8afd6d27255937cc25"
+      },
+      "NORMAL": {
+       "count": 1864,
+       "sha256": "7364a8b6b8e24446cd919d9934e6800744bb8ebaa6d6d5da1c72a355660c0acf"
+      },
+      "TEXCOORD_0": {
+       "count": 1864,
+       "sha256": "4fc33515e3d3e7deff7b23bce6676394d2814a775699b1c1aee9ea55978d6faa"
+      }
+     }
+    }
+   ],
+   "positionsChangedByClearance": true
+  },
+  {
+   "sourceId": "O3D_9ff8fbafd1d3a7",
+   "id": "VMRA_RIGHT_MIDDLE_RECTAL_VEIN_01",
+   "positionsExactAuditedFloat32": true,
+   "sourceTriangleRowsAndCornersExact": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "c352011419003275e691ed83e7042adbb13aae3ef111f3221debf2d0c009ded9",
+     "materialExact": true,
+     "originalUvExact": true,
+     "normalJacobianUpdatedVertices": 1767,
+     "attributes": {
+      "POSITION": {
+       "count": 2644,
+       "sha256": "1eff1be8b2a19495947801dc4c30313d45f86ad634fe984871fdd33973194997"
+      },
+      "NORMAL": {
+       "count": 2644,
+       "sha256": "385e3457619b45bc96a6f948a933990b4c58b4173015fe416a7b7c4e9a349552"
+      },
+      "TEXCOORD_0": {
+       "count": 2644,
+       "sha256": "61c668afadfea7a8ec149136eae35fe9e5c0066b2902ec63e32e56f4be860ca5"
+      }
+     }
+    }
+   ],
+   "positionsChangedByClearance": true
+  },
+  {
+   "sourceId": "O3D_2eb441f3e5bed1",
+   "id": "VMRA_RIGHT_INFERIOR_RECTAL_VEIN_01",
+   "positionsExactAuditedFloat32": true,
+   "sourceTriangleRowsAndCornersExact": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "36201e537a2c0472e6e15c26faf56ea63e6a5881e87a2ef828c83f1ad9f0d891",
+     "materialExact": true,
+     "originalUvExact": true,
+     "normalJacobianUpdatedVertices": 543,
+     "attributes": {
+      "POSITION": {
+       "count": 1745,
+       "sha256": "ce938d85155200ffaa35ab58c089b2ab862334ea5806e441c1cb5bc6f92e381b"
+      },
+      "NORMAL": {
+       "count": 1745,
+       "sha256": "999e6055e0a2edcd22de5082bdf1ed6e76a4ad4a814688957b6beb1365238601"
+      },
+      "TEXCOORD_0": {
+       "count": 1745,
+       "sha256": "9b4a386b1817c7d5d29cf68f9fb9f55eaaa5435f800f0912060c95f4d8dba5e2"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "sourceId": "O3D_91f6c48b88f4ad",
+   "id": "VMRA_RIGHT_VESICAL_PLEXUS_01",
+   "positionsExactAuditedFloat32": true,
+   "sourceTriangleRowsAndCornersExact": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "87aa31df773d4e118cc2a6a8d129025cbdc550abd51078c76dea11bed9819493",
+     "materialExact": true,
+     "originalUvExact": true,
+     "normalJacobianUpdatedVertices": 172,
+     "attributes": {
+      "POSITION": {
+       "count": 72150,
+       "sha256": "2dc2a392f11e0c267f607fd98793101fc7f6e9692f07c047ec9de3e8176661a1"
+      },
+      "NORMAL": {
+       "count": 72150,
+       "sha256": "8343195c749a8421208730aef50b7c5796acb263fe311ad616fc19a1fe677e2f"
+      },
+      "TEXCOORD_0": {
+       "count": 72150,
+       "sha256": "758b1916dc7cedb9f8a0856dec43d41608b2daa1654e52d14f5765e77f1169f4"
+      },
+      "TEXCOORD_1": {
+       "count": 72150,
+       "sha256": "1cb2e8326adf0f18f2be232c3a2995b7687027de322b82907499fd32a6bd3426"
+      }
+     }
+    }
+   ],
+   "positionsChangedByClearance": true
+  },
+  {
+   "sourceId": "O3D_2754ad05743485",
+   "id": "VMRA_RIGHT_INFERIOR_RECTAL_ARTERY_01",
+   "positionsExactAuditedFloat32": true,
+   "sourceTriangleRowsAndCornersExact": true,
+   "primitives": [
+    {
+     "sourceDracoPayloadSha256": "1e6c7e85a3824f70aa3f4d0715eb005d093422469b84291eaa19baabac526a9c",
+     "materialExact": true,
+     "originalUvExact": true,
+     "normalJacobianUpdatedVertices": 540,
+     "attributes": {
+      "POSITION": {
+       "count": 1745,
+       "sha256": "8ef36faa9c9889184f7a602bcc658965bdaeeff40afd809460dd4858b9f875c9"
+      },
+      "NORMAL": {
+       "count": 1745,
+       "sha256": "be8a1f3d56b9165172f75e2174283f1aae331d819ffbed06709db573afd909e6"
+      },
+      "TEXCOORD_0": {
+       "count": 1745,
+       "sha256": "470a5ada081c6c2818893e29f0b907d556e6acf99b1cbb92281fef2019744e1b"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "assetPin": {
+  "path": "anatomy-research/unified-body-v42/rectal-interface/package/rectal-interface.glb",
+  "bytes": 3817816,
+  "sha256": "712a3d5378f424fffbe7c54d98da945b70c168f6f23a89eb2bda4793c87c2d60"
+ },
+ "sourceOriginalDatasetId": "open3d-pelvicfloor",
+ "fieldsFile": "field-definitions.json",
+ "originalMaterialPolicy": "Exact original material JSON and original TEXCOORD attributes; geometry normals changed by inverse-transpose field Jacobians. No source image references in selected materials.",
+ "acceptedForBoundedRectalSlice": true,
+ "reviewFile": "ANATOMY_REVIEW.json",
+ "reviewStatus": "Author and independent exact exported-geometry review passed for bounded educational slice",
+ "clearance": {
+  "generator": "scripts/generate_male_pelvis_clearance.mjs",
+  "inputPackage": "dist/models/vmra-rectal-interface",
+  "inputGlbSha256": "712a3d5378f424fffbe7c54d98da945b70c168f6f23a89eb2bda4793c87c2d60",
+  "inputGlbBytes": 3817816,
+  "method": "smooth spatial displacement field per moved surface (compact C2 Wendland kernel), normals by its Jacobian; topology, UVs and materials unchanged",
+  "toleranceMm": 0.3,
+  "marginMm": 0.5,
+  "surfaces": [
+   {
+    "meshId": "VMRA_RIGHT_MIDDLE_RECTAL_VEIN_01",
+    "nameEn": "Right Middle rectal vein",
+    "mode": "outside",
+    "sigmaMm": 4,
+    "passes": 40,
+    "movedPositions": 2130,
+    "uniquePositions": 2352,
+    "maxShiftMm": 5.64,
+    "minJacobianDet": 0.324,
+    "jacobianDetP01": 0.454,
+    "reflectedObstacles": true,
+    "before": [
+     {
+      "surface": "ZA_4260e2e6c9ea52",
+      "nameEn": "Prostate",
+      "points": 132,
+      "maxDepthMm": 3.84,
+      "yMm": [
+       819.55,
+       824.34
+      ]
+     },
+     {
+      "surface": "ZA_c3852c9c1891ec",
+      "nameEn": "Right Iliococcygeus muscle",
+      "points": 24,
+      "maxDepthMm": 2.05,
+      "yMm": [
+       826.97,
+       828.47
+      ]
+     },
+     {
+      "surface": "ZA_f1e95083320cbb~mirror",
+      "nameEn": "Left Iliococcygeus muscle",
+      "points": 63,
+      "maxDepthMm": 2.05,
+      "yMm": [
+       825.92,
+       829.44
+      ]
+     },
+     {
+      "surface": "ZA_2eb6a1c4651095",
+      "nameEn": "Right Pubococcygeus muscle",
+      "points": 22,
+      "maxDepthMm": 1.75,
+      "yMm": [
+       822.25,
+       839.34
+      ]
+     },
+     {
+      "surface": "ZA_6dcae4acc82cd6~mirror",
+      "nameEn": "Left Pubococcygeus muscle",
+      "points": 16,
+      "maxDepthMm": 1.69,
+      "yMm": [
+       822.62,
+       840.45
+      ]
+     },
+     {
+      "surface": "ZA_b9346f5b751057~mirror",
+      "nameEn": "Left Pubo-analis muscle",
+      "points": 13,
+      "maxDepthMm": 1.55,
+      "yMm": [
+       816.97,
+       817.8
+      ]
+     },
+     {
+      "surface": "ZA_9dfd5d2d75afd8",
+      "nameEn": "Right Pubo-analis muscle",
+      "points": 10,
+      "maxDepthMm": 1.55,
+      "yMm": [
+       816.65,
+       817.21
+      ]
+     },
+     {
+      "surface": "VMRA_RECTUM_ANAL_REGION_01",
+      "nameEn": "Rectum and anal canal region",
+      "points": 80,
+      "maxDepthMm": 0.55,
+      "yMm": [
+       814.48,
+       839.42
+      ]
+     }
+    ],
+    "residual": [
+     {
+      "surface": "ZA_2eb6a1c4651095",
+      "nameEn": "Right Pubococcygeus muscle",
+      "points": 23,
+      "maxDepthMm": 1.69,
+      "yMm": [
+       823.01,
+       840.57
+      ]
+     },
+     {
+      "surface": "ZA_6dcae4acc82cd6~mirror",
+      "nameEn": "Left Pubococcygeus muscle",
+      "points": 7,
+      "maxDepthMm": 1.66,
+      "yMm": [
+       836.01,
+       840.42
+      ]
+     },
+     {
+      "surface": "ZA_9dfd5d2d75afd8",
+      "nameEn": "Right Pubo-analis muscle",
+      "points": 7,
+      "maxDepthMm": 1.45,
+      "yMm": [
+       816.61,
+       816.78
+      ]
+     },
+     {
+      "surface": "ZA_b9346f5b751057~mirror",
+      "nameEn": "Left Pubo-analis muscle",
+      "points": 1,
+      "maxDepthMm": 1.42,
+      "yMm": [
+       816.78,
+       816.78
+      ]
+     },
+     {
+      "surface": "VMRA_RECTUM_ANAL_REGION_01",
+      "nameEn": "Rectum and anal canal region",
+      "points": 13,
+      "maxDepthMm": 0.6,
+      "yMm": [
+       839.02,
+       840.1
+      ]
+     },
+     {
+      "surface": "ZA_4260e2e6c9ea52",
+      "nameEn": "Prostate",
+      "points": 12,
+      "maxDepthMm": 0.49,
+      "yMm": [
+       820.41,
+       820.49
+      ]
+     }
+    ]
+   },
+   {
+    "meshId": "VMRA_RIGHT_MIDDLE_RECTAL_ARTERY_01",
+    "nameEn": "Right Middle rectal artery",
+    "mode": "outside",
+    "sigmaMm": 4,
+    "passes": 40,
+    "movedPositions": 973,
+    "uniquePositions": 1632,
+    "maxShiftMm": 8.14,
+    "minJacobianDet": 0.047,
+    "jacobianDetP01": 0.049,
+    "reflectedObstacles": true,
+    "before": [
+     {
+      "surface": "ZA_f1e95083320cbb~mirror",
+      "nameEn": "Left Iliococcygeus muscle",
+      "points": 26,
+      "maxDepthMm": 1.87,
+      "yMm": [
+       827.19,
+       833.39
+      ]
+     },
+     {
+      "surface": "ZA_c3852c9c1891ec",
+      "nameEn": "Right Iliococcygeus muscle",
+      "points": 41,
+      "maxDepthMm": 1.85,
+      "yMm": [
+       829.58,
+       833.3
+      ]
+     },
+     {
+      "surface": "ZA_2eb6a1c4651095",
+      "nameEn": "Right Pubococcygeus muscle",
+      "points": 30,
+      "maxDepthMm": 1.6,
+      "yMm": [
+       824.42,
+       836.88
+      ]
+     },
+     {
+      "surface": "ZA_6dcae4acc82cd6~mirror",
+      "nameEn": "Left Pubococcygeus muscle",
+      "points": 7,
+      "maxDepthMm": 1.58,
+      "yMm": [
+       825.96,
+       834.84
+      ]
+     },
+     {
+      "surface": "ZA_b9346f5b751057~mirror",
+      "nameEn": "Left Pubo-analis muscle",
+      "points": 11,
+      "maxDepthMm": 1.52,
+      "yMm": [
+       817.15,
+       817.25
+      ]
+     },
+     {
+      "surface": "ZA_9dfd5d2d75afd8",
+      "nameEn": "Right Pubo-analis muscle",
+      "points": 1,
+      "maxDepthMm": 1.52,
+      "yMm": [
+       817.15,
+       817.15
+      ]
+     },
+     {
+      "surface": "VMRA_RECTUM_ANAL_REGION_01",
+      "nameEn": "Rectum and anal canal region",
+      "points": 83,
+      "maxDepthMm": 0.93,
+      "yMm": [
+       820.08,
+       833.09
+      ]
+     },
+     {
+      "surface": "VMRA_RECTUM_ANAL_REGION_01~mirror",
+      "nameEn": "Rectum and anal canal region",
+      "points": 40,
+      "maxDepthMm": 0.91,
+      "yMm": [
+       819.95,
+       821.98
+      ]
+     }
+    ],
+    "residual": [
+     {
+      "surface": "VMRA_RECTUM_ANAL_REGION_01",
+      "nameEn": "Rectum and anal canal region",
+      "points": 4,
+      "maxDepthMm": 0.91,
+      "yMm": [
+       821.67,
+       822.08
+      ]
+     },
+     {
+      "surface": "VMRA_RECTUM_ANAL_REGION_01~mirror",
+      "nameEn": "Rectum and anal canal region",
+      "points": 2,
+      "maxDepthMm": 0.66,
+      "yMm": [
+       821.44,
+       821.82
+      ]
+     }
+    ]
+   },
+   {
+    "meshId": "VMRA_RIGHT_VESICAL_PLEXUS_01",
+    "nameEn": "Right vesical plexus",
+    "mode": "outside",
+    "sigmaMm": 5,
+    "passes": 40,
+    "movedPositions": 14530,
+    "uniquePositions": 20849,
+    "maxShiftMm": 8.39,
+    "minJacobianDet": 0.093,
+    "jacobianDetP01": 0.137,
+    "reflectedObstacles": true,
+    "before": [
+     {
+      "surface": "ZA_4260e2e6c9ea52~mirror",
+      "nameEn": "Prostate",
+      "points": 321,
+      "maxDepthMm": 5.52,
+      "yMm": [
+       811.56,
+       826.58
+      ]
+     },
+     {
+      "surface": "ZA_b73d2b0c50e462",
+      "nameEn": "Corpus cavernosum of penis",
+      "points": 161,
+      "maxDepthMm": 5.12,
+      "yMm": [
+       808.53,
+       814.36
+      ]
+     },
+     {
+      "surface": "ZA_4260e2e6c9ea52",
+      "nameEn": "Prostate",
+      "points": 788,
+      "maxDepthMm": 5.09,
+      "yMm": [
+       812.06,
+       827.62
+      ]
+     },
+     {
+      "surface": "ZA_b73d2b0c50e462~mirror",
+      "nameEn": "Corpus cavernosum of penis",
+      "points": 135,
+      "maxDepthMm": 4.66,
+      "yMm": [
+       808.16,
+       813.76
+      ]
+     },
+     {
+      "surface": "O3D_7350bb10a44a9c~mirror",
+      "nameEn": "Urinary bladder",
+      "points": 206,
+      "maxDepthMm": 3.78,
+      "yMm": [
+       831.25,
+       873.58
+      ]
+     },
+     {
+      "surface": "ZA_3f92302d87fb68~mirror",
+      "nameEn": "Left Seminal gland",
+      "points": 84,
+      "maxDepthMm": 2.27,
+      "yMm": [
+       833.5,
+       857.27
+      ]
+     },
+     {
+      "surface": "ZA_d33f7508dba250",
+      "nameEn": "Right Seminal gland",
+      "points": 111,
+      "maxDepthMm": 2.26,
+      "yMm": [
+       842.02,
+       857.49
+      ]
+     },
+     {
+      "surface": "ZA_2eb6a1c4651095",
+      "nameEn": "Right Pubococcygeus muscle",
+      "points": 20,
+      "maxDepthMm": 1.87,
+      "yMm": [
+       822.08,
+       828.1
+      ]
+     },
+     {
+      "surface": "ZA_9dfd5d2d75afd8",
+      "nameEn": "Right Pubo-analis muscle",
+      "points": 20,
+      "maxDepthMm": 1.82,
+      "yMm": [
+       817.63,
+       819.04
+      ]
+     },
+     {
+      "surface": "ZA_b9346f5b751057~mirror",
+      "nameEn": "Left Pubo-analis muscle",
+      "points": 9,
+      "maxDepthMm": 1.6,
+      "yMm": [
+       816.44,
+       826.13
+      ]
+     },
+     {
+      "surface": "ZA_6dcae4acc82cd6~mirror",
+      "nameEn": "Left Pubococcygeus muscle",
+      "points": 6,
+      "maxDepthMm": 1.55,
+      "yMm": [
+       824.14,
+       828.32
+      ]
+     },
+     {
+      "surface": "ZA_c3852c9c1891ec",
+      "nameEn": "Right Iliococcygeus muscle",
+      "points": 2,
+      "maxDepthMm": 1.37,
+      "yMm": [
+       836.16,
+       836.28
+      ]
+     },
+     {
+      "surface": "ZA_f1e95083320cbb~mirror",
+      "nameEn": "Left Iliococcygeus muscle",
+      "points": 2,
+      "maxDepthMm": 1.31,
+      "yMm": [
+       837.07,
+       837.29
+      ]
+     },
+     {
+      "surface": "VMRA_RECTUM_ANAL_REGION_01~mirror",
+      "nameEn": "Rectum and anal canal region",
+      "points": 65,
+      "maxDepthMm": 0.95,
+      "yMm": [
+       884.17,
+       889.88
+      ]
+     }
+    ],
+    "residual": [
+     {
+      "surface": "ZA_9dfd5d2d75afd8",
+      "nameEn": "Right Pubo-analis muscle",
+      "points": 26,
+      "maxDepthMm": 1.73,
+      "yMm": [
+       816.73,
+       827.66
+      ]
+     },
+     {
+      "surface": "ZA_b9346f5b751057~mirror",
+      "nameEn": "Left Pubo-analis muscle",
+      "points": 8,
+      "maxDepthMm": 1.69,
+      "yMm": [
+       814.64,
+       820.08
+      ]
+     },
+     {
+      "surface": "ZA_6dcae4acc82cd6~mirror",
+      "nameEn": "Left Pubococcygeus muscle",
+      "points": 22,
+      "maxDepthMm": 1.53,
+      "yMm": [
+       824.01,
+       829.22
+      ]
+     },
+     {
+      "surface": "ZA_2eb6a1c4651095",
+      "nameEn": "Right Pubococcygeus muscle",
+      "points": 36,
+      "maxDepthMm": 1.5,
+      "yMm": [
+       825.05,
+       829.47
+      ]
+     },
+     {
+      "surface": "ZA_c3852c9c1891ec",
+      "nameEn": "Right Iliococcygeus muscle",
+      "points": 4,
+      "maxDepthMm": 1.36,
+      "yMm": [
+       839.61,
+       839.87
+      ]
+     },
+     {
+      "surface": "ZA_f1e95083320cbb~mirror",
+      "nameEn": "Left Iliococcygeus muscle",
+      "points": 3,
+      "maxDepthMm": 1.34,
+      "yMm": [
+       839.58,
+       839.95
+      ]
+     },
+     {
+      "surface": "ZA_4260e2e6c9ea52",
+      "nameEn": "Prostate",
+      "points": 42,
+      "maxDepthMm": 0.54,
+      "yMm": [
+       813.48,
+       815.98
+      ]
+     },
+     {
+      "surface": "ZA_4260e2e6c9ea52~mirror",
+      "nameEn": "Prostate",
+      "points": 4,
+      "maxDepthMm": 0.41,
+      "yMm": [
+       813.3,
+       813.43
+      ]
+     },
+     {
+      "surface": "O3D_7350bb10a44a9c~mirror",
+      "nameEn": "Urinary bladder",
+      "points": 8,
+      "maxDepthMm": 0.41,
+      "yMm": [
+       835.52,
+       835.7
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "VMRA_DESCENDING_SIGMOID_COLON_01",
+    "conceptId": "",
+    "nameEn": "Descending and sigmoid colon",
+    "nameKo": "내림잘록창자와 구불잘록창자",
+    "sourceNodeName": "Descending and sigmoid colon",
+    "sourcePath": "Source-derived intestinal anatomy/Descending and sigmoid colon",
+    "sourceFile": "lower-bowel.glb",
+    "system": "visceral",
+    "displaySystem": "visceral",
+    "meshIds": [
+      "VMRA_DESCENDING_SIGMOID_COLON_01"
+    ],
+    "bounds": [
+      [
+        -0.01824120245873928,
+        0.8780402541160583,
+        -0.057990554720163345
+      ],
+      [
+        0.11537585407495499,
+        1.1351521015167236,
+        0.04098358750343323
+      ]
+    ],
+    "vertices": 12372,
+    "triangles": 24744,
+    "license": "CC-BY-SA-4.0",
+    "additionalAttribution": [],
+    "appearance": "organ",
+    "appearanceStyle": {
+      "color": "#ad5e4d",
+      "roughness": 0.72
+    },
+    "elementId": "VMRA_DESCENDING_SIGMOID_COLON_01",
+    "anatomicalRepresentation": "source-derived-surface",
+    "anatomicalScope": {
+      "kind": "compound",
+      "label": "Descending and sigmoid colon",
+      "note": "Whole source course with shared/partial regional scope; anatomical segment borders are not separately segmented. Bounded pelvic bladder-clearance adjustment preserves source topology and distant interfaces."
+    },
+    "sourceDatasetId": "vmra-lower-bowel",
+    "sourceOriginalDatasetId": "z-anatomy",
+    "sourceOriginalMeshId": "ZA_131fcc6cfdb0ae",
+    "geometryClassification": "source-derived anatomical adjustment",
+    "isMeasuredAnatomy": false,
+    "correction": {
+      "generator": "scripts/generate_body_corrections_abdomen.mjs",
+      "modification": "Wall pressed off its neighbours where it ran into them (Left Psoas major 15.54 mm, Left Iliacus muscle 9.84 mm, Jejunum 6.47 mm, Left External iliac vein 5.02 mm): each along its neighbour's normal; the dent spread over the wall around it; the junction with the rectum unchanged. At the pelvic brim the wall over Left External iliac artery (0.62 mm inside it), Left External iliac vein (0.22 mm inside it), Left Ureter (0.61 mm inside it) is moved forward past them, so that they lie behind it.",
+      "noteKo": "원본 하행·S상결장은 대요근 속으로 15.5 mm, 장골근 속으로 9.8 mm, 공장 속으로 6.5 mm 들어가 있었습니다. 맞닿는 벽만 눌러 그 위에 얹히게 했습니다. 직장과 이어지는 곳은 그대로입니다. 골반 가장자리에서는 좌측 외장골동·정맥 등이 결장 뒤에 오도록 그 앞의 벽을 앞으로 옮겼습니다."
+    }
+  },
+  {
+    "id": "VMRA_RECTUM_ANAL_REGION_01",
+    "conceptId": "",
+    "nameEn": "Rectum and anal canal region",
+    "nameKo": "곧창자 및 항문관 영역",
+    "sourceNodeName": "Rectum and anal canal region",
+    "sourcePath": "Source-derived intestinal anatomy/Rectum and anal canal region",
+    "sourceFile": "lower-bowel.glb",
+    "system": "visceral",
+    "displaySystem": "visceral",
+    "meshIds": [
+      "VMRA_RECTUM_ANAL_REGION_01"
+    ],
+    "bounds": [
+      [
+        -0.026214631274342537,
+        0.8037493228912354,
+        -0.07176436483860016
+      ],
+      [
+        0.0353546142578125,
+        0.9263793230056763,
+        -0.022944137454032898
+      ]
+    ],
+    "vertices": 1716,
+    "triangles": 3432,
+    "license": "CC-BY-SA-4.0",
+    "additionalAttribution": [],
+    "appearance": "organ",
+    "appearanceStyle": {
+      "color": "#ad5e4d",
+      "roughness": 0.72
+    },
+    "elementId": "VMRA_RECTUM_ANAL_REGION_01",
+    "anatomicalRepresentation": "source-derived-surface",
+    "anatomicalScope": {
+      "kind": "compound",
+      "label": "Rectum and anal canal region",
+      "note": "Whole source course with shared/partial regional scope; anatomical segment borders are not separately segmented. Bounded pelvic bladder-clearance adjustment preserves source topology and distant interfaces."
+    },
+    "sourceDatasetId": "vmra-lower-bowel",
+    "sourceOriginalDatasetId": "z-anatomy",
+    "sourceOriginalMeshId": "ZA_922fc374d403a4",
+    "geometryClassification": "source-derived anatomical adjustment",
+    "isMeasuredAnatomy": false
+  }
+]

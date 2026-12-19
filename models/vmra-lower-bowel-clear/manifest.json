@@ -1,0 +1,242 @@
+{
+  "dataset": "Source-derived lower bowel",
+  "datasetId": "vmra-lower-bowel",
+  "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+  "license": "CC BY-SA 4.0; retain supplied BodyParts3D upstream notice",
+  "licenseSourceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Z-Anatomy / BodyParts3D; bounded lower-bowel surface adjustment by JIN Anatomy Studio.",
+  "modifications": "Whole original bowel walls displaced locally to clear the unchanged native bladder; topology and distant interfaces preserved. Original raw source files remain unchanged and archived. Separate derived identifiers and partial anatomical scope. Corrected copy (2026-12-02, scripts/generate_body_corrections_abdomen.mjs, input: the unchanged package dist/models/vmra-lower-bowel): VMRA_DESCENDING_SIGMOID_COLON_01 (Descending and sigmoid colon): Wall pressed off its neighbours where it ran into them (Left Psoas major 15.54 mm, Left Iliacus muscle 9.84 mm, Jejunum 6.47 mm, Left External iliac vein 5.02 mm): each along its neighbour's normal; the dent spread over the wall around it; the junction with the rectum unchanged. At the pelvic brim the wall over Left External iliac artery (0.62 mm inside it), Left External iliac vein (0.22 mm inside it), Left Ureter (0.61 mm inside it) is moved forward past them, so that they lie behind it.",
+  "coordinates": {
+    "up": "+Y",
+    "front": "+Z",
+    "left": "+X",
+    "units": "metres",
+    "bounds": [
+      [
+        -0.026214631274342537,
+        0.8037493228912354,
+        -0.07176436483860016
+      ],
+      [
+        0.114278145134449,
+        1.1344690322875977,
+        0.035734858363866806
+      ]
+    ],
+    "sourceToApp": "Identity shared frame; local authored coordinates explicitly recorded"
+  },
+  "geometryMeshCount": 2,
+  "structureCount": 2,
+  "triangleCount": 28176,
+  "totalGlbBytes": 680488,
+  "geometryFile": "meshes.json",
+  "structuresFile": "structures.json",
+  "anatomicalRepresentation": "source-derived-surface",
+  "chunks": [
+    {
+      "file": "lower-bowel.glb",
+      "system": "visceral",
+      "bytes": 680488,
+      "meshCount": 2,
+      "meshIds": [
+        "VMRA_DESCENDING_SIGMOID_COLON_01",
+        "VMRA_RECTUM_ANAL_REGION_01"
+      ],
+      "sha256": "9c2a88bdcc6c58cf062bd2a3f624815571f4da865cd6774e7c783d4100152052"
+    }
+  ],
+  "limitations": [
+    "Source surface scope is shared/partial; names are reviewed region descriptions, not precise region segmentation.",
+    "Preserves exact source triangle topology and distant interfaces. Coordinates inside the bounded cage are authored adjustments, not measured anatomy.",
+    "Analytic positive Jacobian guarantees a nonfolding continuous cage map; piecewise planar mesh geometry still requires collision review.",
+    "Three original taenia surfaces are withheld from composition unless matched derivatives are separately accepted.",
+    "No taenia derivative, missing terminal nerve arbor or exact anatomical segment boundary is fabricated. Existing rectal vessel contacts are separately reviewed."
+  ],
+  "provenanceFile": "source-provenance.json",
+  "correction": {
+    "generator": "scripts/generate_body_corrections_abdomen.mjs",
+    "inputPackage": "dist/models/vmra-lower-bowel",
+    "meshes": [
+      {
+        "id": "VMRA_DESCENDING_SIGMOID_COLON_01",
+        "modification": "Wall pressed off its neighbours where it ran into them (Left Psoas major 15.54 mm, Left Iliacus muscle 9.84 mm, Jejunum 6.47 mm, Left External iliac vein 5.02 mm): each along its neighbour's normal; the dent spread over the wall around it; the junction with the rectum unchanged. At the pelvic brim the wall over Left External iliac artery (0.62 mm inside it), Left External iliac vein (0.22 mm inside it), Left Ureter (0.61 mm inside it) is moved forward past them, so that they lie behind it.",
+        "checks": {
+          "clearance": {
+            "Left Psoas major [ZA_f9d21448fdcb43]": {
+              "before": {
+                "inside": 445,
+                "deepestMm": 15.54
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left Iliacus muscle [ZA_6a1e88294f849c]": {
+              "before": {
+                "inside": 1064,
+                "deepestMm": 9.84
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Jejunum [VMRA_JEJUNUM_01]": {
+              "before": {
+                "inside": 91,
+                "deepestMm": 6.47
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left Transversus abdominis muscle [ZA_15d0978f961e75]": {
+              "before": {
+                "inside": 318,
+                "deepestMm": 3.61
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left Hip bone [ZA_cab46e9b54579d]": {
+              "before": {
+                "inside": 99,
+                "deepestMm": 4.38
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left Psoas minor [REF_73ca8e9d4e8676]": {
+              "before": {
+                "inside": 14,
+                "deepestMm": 2.33
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left External iliac vein [ZA_ca8d12f81ee572]": {
+              "before": {
+                "inside": 49,
+                "deepestMm": 5.02
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left External iliac artery [VMRA_BC_ZA_bd135ad27cdc00]": {
+              "before": {
+                "inside": 54,
+                "deepestMm": 4.66
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left Internal iliac vein [REF_b6c3b5345e67c2]": {
+              "before": {
+                "inside": 9,
+                "deepestMm": 2.4
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left Internal iliac artery [REF_fe1ce28956560e]": {
+              "before": {
+                "inside": 22,
+                "deepestMm": 3.09
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left Anterior division of internal iliac artery [ZA_00c0203e8963e8]": {
+              "before": {
+                "inside": 3,
+                "deepestMm": 1.98
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left Inferior gluteal artery [VMRA_BC_ZA_fe960ca6139ec1]": {
+              "before": {
+                "inside": 1,
+                "deepestMm": 1.59
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            }
+          },
+          "brimVessels": {
+            "Left External iliac artery [VMRA_BC_ZA_bd135ad27cdc00]": {
+              "before": {
+                "inside": 9,
+                "deepestMm": 0.62
+              },
+              "after": {
+                "inside": 1,
+                "deepestMm": 0
+              }
+            },
+            "Left External iliac vein [ZA_ca8d12f81ee572]": {
+              "before": {
+                "inside": 2,
+                "deepestMm": 0.22
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left Ureter [VMRA_BC_ZA_73197d95f1e40b]": {
+              "before": {
+                "inside": 18,
+                "deepestMm": 0.61
+              },
+              "after": {
+                "inside": 6,
+                "deepestMm": 0.22
+              }
+            },
+            "Left testicular artery [VMRA_BC_ZA_b76e75fc4b9543]": {
+              "before": {
+                "inside": 0,
+                "deepestMm": 0
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            },
+            "Left testicular vein [VMRA_BC_ZA_eea768010b03a5]": {
+              "before": {
+                "inside": 0,
+                "deepestMm": 0
+              },
+              "after": {
+                "inside": 0,
+                "deepestMm": 0
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

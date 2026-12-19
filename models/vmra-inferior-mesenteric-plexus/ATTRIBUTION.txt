@@ -1,5 +1,5 @@
 Inferior mesenteric plexus · Illustrative reconstruction
-VMRA Anatomy Studio (2026).
+JIN Anatomy Studio (2026).
 CC-BY-SA-4.0 · https://creativecommons.org/licenses/by-sa/4.0/
 New illustrative nerve surfaces follow external corridors derived from original inferior mesenteric, left-colic and sigmoid arterial surfaces. Neural departures toward the composed compound bowel wall, thread positions, thickness and junctions are authored. This is not measured nerve segmentation. Original anatomical files remain unchanged.
 Representative regional sympathetic contribution toward the descending and sigmoid regions of one intact compound bowel surface. Exact nerve fibers, caliber, complete innervation and a sharp internal territorial boundary are not measured or claimed. Upstream neural connections, pelvic parasympathetic pathways and intramural branches are not represented.
@@ -8,7 +8,7 @@ Geometry sources:
 Z-Anatomy — The libre 3D atlas of anatomy — Gauthier Kervyn, Marcin Zielinski, Lluis Vinent
 https://github.com/Z-Anatomy/Models-of-human-anatomy
 CC-BY-SA-4.0 · https://creativecommons.org/licenses/by-sa/4.0/
-Source arterial and intestinal geometry underlying the geometric guides and organ-facing approach. The composed intestinal surfaces include the recorded VMRA source-derived accommodation.
+Source arterial and intestinal geometry underlying the geometric guides and organ-facing approach. The composed intestinal surfaces include the recorded source-derived accommodation.
 
 BodyParts3D — The Database Center for Life Science
 https://lifesciencedb.jp/bp3d/

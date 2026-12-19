@@ -1196,7 +1196,7 @@
         "sourceUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
         "license": "CC-BY-SA-4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "use": "Source arterial and intestinal geometry underlying the geometric guides and organ-facing approach. The composed intestinal surfaces include the recorded VMRA source-derived accommodation."
+        "use": "Source arterial and intestinal geometry underlying the geometric guides and organ-facing approach. The composed intestinal surfaces include the recorded source-derived accommodation."
       },
       {
         "title": "BodyParts3D",
