@@ -5,17 +5,17 @@
   {
    "path": "vmra-anatomy/dist/models/open3d-pelvicfloor/open3d-pelvicfloor-arterial-01.glb",
    "bytes": 362372,
-   "sha256": "2dea1ec0284277fd7111ddb0b678126e9c465a372bd88d8a4d74610cb78dae54"
+   "sha256": "0833dc285da127f90502b44379b476ffdde4fa152585f98d05276ad1ba30df2d"
   },
   {
    "path": "vmra-anatomy/dist/models/open3d-pelvicfloor/open3d-pelvicfloor-nervous-01.glb",
    "bytes": 781396,
-   "sha256": "9770ccd94bd298aca539c0f36b0f946d1142141e0220e235f9a7f29ddf69cfd7"
+   "sha256": "d8dd304ed01f65b483c8122bd56c248fb75d7820642124fae5124daa69d1e586"
   },
   {
    "path": "vmra-anatomy/dist/models/open3d-pelvicfloor/open3d-pelvicfloor-venous-01.glb",
    "bytes": 208804,
-   "sha256": "be92904aa9cfe2bb91e2cee91e8ce392260830f98e216d5b36d8148953193a33"
+   "sha256": "4bbb0821ae1a245891bf8d4990adc5c0c8245972af48496f3f8208a3af4aa225"
   },
   {
    "path": "vmra-anatomy/dist/models/open3d-pelvicfloor/ATTRIBUTION.txt",

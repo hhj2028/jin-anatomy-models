@@ -10,7 +10,7 @@
     {
       "path": "vmra-anatomy/dist/models/open3d-muscles-thorax-abdomen/manifest.json",
       "bytes": 9876,
-      "sha256": "47b7835ae6aee5951edb19dc7805984f95e6d191a57078a593ecb171c7eeaec0"
+      "sha256": "d754cfcb4c3194117f6d504b7d4aa1a23402e6fea81e509887fab7ca9e0d787b"
     },
     {
       "path": "vmra-anatomy/dist/models/open3d-muscles-thorax-abdomen/meshes.json",
@@ -20,7 +20,7 @@
     {
       "path": "vmra-anatomy/dist/models/open3d-muscles-thorax-abdomen/open3d-muscles-thorax-abdomen-skeletal-01.glb",
       "bytes": 1599416,
-      "sha256": "3b99be95a78097fb77b93140f0a9b500a1cd6ee5ea30d24052934fcd63344c0c"
+      "sha256": "09040a2e029d7a56cb2a30df9c1b3f0978c99a72836e45877d2d03b44f5ba318"
     },
     {
       "path": "vmra-anatomy/dist/models/open3d-muscles-thorax-abdomen/ATTRIBUTION.txt",
